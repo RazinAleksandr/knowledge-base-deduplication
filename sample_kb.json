@@ -1,0 +1,38 @@
+[
+    {
+      "solution_id": "FD-001",
+      "title": "How to <strong>reset</strong> your password",
+      "description_text": "<p>To reset your password:</p><ol><li>Go to Settings</li><li>Click Security</li><li>Enter new password</li><li>Confirm password</li></ol><p><strong>Note:</strong> Make sure your password is secure!</p>",
+      "category": "Accounts",
+      "folder": "Passwords"
+    },
+    {
+      "solution_id": "FD-002", 
+      "title": "Password Reset Guide",
+      "description_text": "## Password Reset Steps\n\n1. Navigate to **Settings**\n2. Select *Security* section\n3. Enter your new password\n4. Confirm the password\n\n> **Important:** Ensure your password meets security requirements!\n\n### Troubleshooting\nIf you have issues, contact support.",
+      "category": "Accounts",
+      "folder": ""
+    },
+    {
+      "solution_id": "FD-003",
+      "title": "Chart Timeframe Change",
+      "description_text": "To change the timeframe on your chart, use the timeframe selector located on the chart toolbar. You can choose from various timeframes including 1 minute, 5 minutes, 1 hour, 1 day, and more. This allows you to view price movements over different time periods. The timeframe selector is typically located in the top-left corner of the chart interface.",
+      "category": "Charts",
+      "folder": null
+    },
+    {
+      "solution_id": "FD-004",
+      "title": "Changing Chart Timeframes",
+      "description_text": "## How to Change Chart Timeframes\n\n1. **Locate the timeframe selector** - It's usually in the top-left area of your chart\n2. **Click on the current timeframe** (e.g., '1D', '1H', '5M')\n3. **Select your desired timeframe** from the dropdown menu\n4. **Available options include:**\n   - 1 minute (1M)\n   - 5 minutes (5M)\n   - 1 hour (1H)\n   - 1 day (1D)\n   - 1 week (1W)\n\nThis feature helps you analyze price movements across different time scales.",
+      "category": "Charts",
+      "folder": null
+    },
+    {
+      "solution_id": "FD-005",
+      "title": "Account Settings",
+      "description_text": "Access your account settings by clicking on your profile icon in the top-right corner of the screen. From there, you can modify your personal information, change notification preferences, update security settings, and manage your subscription. All changes are saved automatically.",
+      "category": "Accounts",
+      "folder": "Profile"
+    }
+  ]
+  

@@ -1,0 +1,139 @@
+{
+  "_comment": "Knowledge Base Deduplication Service Configuration",
+  "_description": "This configuration file contains all settings for the ML deduplication pipeline. All Click CLI arguments have been moved here for centralized configuration management.",
+  
+  "pipeline": {
+    "_comment": "Main pipeline configuration settings",
+    "log_level": "INFO",
+    "log_level_options": ["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"],
+    "_log_level_comment": "Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL",
+    "output_dir": "./data",
+    "_output_dir_comment": "Directory where all artifacts (embeddings, indexes, results) will be saved"
+  },
+  
+  "preprocessing": {
+    "_comment": "Text preprocessing and chunking configuration",
+    "chunk_size": 400,
+    "_chunk_size_comment": "Maximum number of characters per text chunk (used for chunk-level similarity search)",
+    "chunk_overlap": 50,
+    "_chunk_overlap_comment": "Number of characters to overlap between consecutive chunks",
+    "max_title_length": 1000,
+    "_max_title_length_comment": "Maximum length for article titles (longer titles will be truncated)",
+    "max_solution_length": 200000,
+    "_max_solution_length_comment": "Maximum length for article content (longer content will be truncated)",
+    "remove_html": true,
+    "_remove_html_comment": "Whether to strip HTML tags from article content",
+    "normalize_unicode": true,
+    "_normalize_unicode_comment": "Whether to normalize Unicode characters (e.g., convert smart quotes to regular quotes)"
+  },
+  
+  "vectorization": {
+    "_comment": "OpenAI embedding generation configuration",
+    "embedding_model": "text-embedding-3-large",
+    "embedding_model_options": [
+      "text-embedding-3-small",
+      "text-embedding-3-large",
+      "text-embedding-ada-002"
+    ],
+    "_embedding_model_comment": "OpenAI embedding model: text-embedding-3-small, text-embedding-3-large, text-embedding-ada-002",
+    "batch_size": 100,
+    "_batch_size_comment": "Number of texts to process in one API call (higher = faster but more memory)",
+    "api_timeout": 30,
+    "_api_timeout_comment": "Timeout in seconds for OpenAI API calls",
+    "max_retries": 3,
+    "_max_retries_comment": "Maximum number of retry attempts for failed API calls",
+    "levels": ["title", "solution", "chunks"],
+    "level_options": ["title", "solution", "chunks"],
+    "_levels_comment": "Text levels to vectorize: title (article titles), solution (full content), chunks (text chunks)"
+  },
+  
+    "indexing": {
+      "_comment": "ANN (Approximate Nearest Neighbor) index configuration",
+      "metric": "angular",
+      "metric_options": ["angular", "euclidean", "manhattan", "hamming", "dot"],
+      "_metric_comment": "Distance metric for Annoy index: angular, euclidean, manhattan, hamming, dot",
+      "n_trees": 100,
+      "_n_trees_comment": "Number of trees for Annoy index (higher = more accurate but slower to build)"
+    },
+  
+  "search": {
+    "_comment": "Similarity search configuration",
+    "default_similarity_threshold": 0.8,
+    "_default_similarity_threshold_comment": "Minimum cosine similarity score for candidate pairs (0.0-1.0)",
+    "default_top_k": 5,
+    "_default_top_k_comment": "Number of nearest neighbors to retrieve for each query",
+    "default_levels": ["solution"],
+    "level_options": ["title", "solution", "chunks"],
+    "_default_levels_comment": "Default text levels to search across: title, solution, chunks"
+  },
+  
+  "classification": {
+    "_comment": "GPT classification configuration for duplicate detection",
+    "enabled": true,
+    "_enabled_comment": "Whether to enable GPT classification of candidate pairs (requires OpenAI API key)",
+    "model": "gpt-5",
+    "model_options": ["gpt-4o-mini", "gpt-4o", "gpt-5"],
+    "_model_comment": "OpenAI model for classification: gpt-4o-mini, gpt-4o, gpt-5",
+    "batch_size": 10,
+    "_batch_size_comment": "Number of candidate pairs to classify in one API call",
+    "max_retries": 3,
+    "_max_retries_comment": "Maximum retry attempts for failed classification API calls",
+    "temperature": 0.0,
+    "_temperature_comment": "GPT temperature (0.0 = deterministic, 1.0 = creative)",
+    "max_tokens": 1000,
+    "_max_tokens_comment": "Maximum tokens for GPT classification responses"
+  },
+  
+  "api": {
+    "_comment": "API keys and external service configuration",
+    "openai_api_key": null,
+    "_openai_api_key_comment": "OpenAI API key (can also be set via OPENAI_API_KEY environment variable)"
+  },
+  
+  "commands": {
+    "_comment": "Command-specific configuration (replaces Click CLI arguments)",
+    "load_base": {
+      "_comment": "Configuration for load-base command",
+      "data_path": "data.json",
+      "_data_path_comment": "Path to knowledge base JSON file (required for load-base)",
+      "raw_input": true,
+      "_raw_input_comment": "Whether input data is in hierarchical format and needs transformation to flat format",
+      "embedding_model": "text-embedding-3-large",
+      "_embedding_model_comment": "Override embedding model for this command",
+      "chunk_size": 300,
+      "_chunk_size_comment": "Override chunk size for this command",
+      "batch_size": 100,
+      "_batch_size_comment": "Override batch size for this command",
+      "levels": ["title", "solution", "chunks"],
+      "_levels_comment": "Override levels to vectorize for this command",
+      "index_metric": "angular",
+      "_index_metric_comment": "Override index metric for this command",
+      "n_trees": 100,
+      "_n_trees_comment": "Override number of trees for this command"
+    },
+    "scan_base": {
+      "_comment": "Configuration for scan-base command",
+      "threshold": 0.95,
+      "_threshold_comment": "Similarity threshold for candidate selection",
+      "top_k": 2,
+      "_top_k_comment": "Number of nearest neighbors to retrieve",
+      "levels": ["solution", "chunks"],
+      "_levels_comment": "Text levels to search across",
+      "overwrite": true,
+      "_overwrite_comment": "Whether to overwrite existing result files (true) or add timestamp (false)"
+    },
+    "check_new": {
+      "_comment": "Configuration for check-new command",
+      "input": "new_items.json",
+      "_input_comment": "Path to new solutions JSON file (required for check-new)",
+      "threshold": 0.8,
+      "_threshold_comment": "Similarity threshold for candidate selection",
+      "top_k": 5,
+      "_top_k_comment": "Number of nearest neighbors to retrieve",
+      "levels": ["solution"],
+      "_levels_comment": "Text levels to search across",
+      "overwrite": true,
+      "_overwrite_comment": "Whether to overwrite existing result files (true) or add timestamp (false)"
+    }
+  }
+}

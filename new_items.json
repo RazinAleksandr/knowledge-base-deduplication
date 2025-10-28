@@ -1,0 +1,30 @@
+[
+  {
+    "solution_id": "NEW-001",
+    "title": "How to reset your password",
+    "description_text": "Go to Settings, click Security, enter your new password and confirm it. Make sure your password is secure!",
+    "category": "Accounts",
+    "folder": "Passwords"
+  },
+  {
+    "solution_id": "NEW-002",
+    "title": "Reset credentials on the platform",
+    "description_text": "If you forgot your password, open Settings and navigate to the Security section. There you can request a password reset link.",
+    "category": "Accounts",
+    "folder": "Passwords"
+  },
+  {
+    "solution_id": "NEW-003",
+    "title": "Deposit and funding limits overview",
+    "description_text": "Use the timeframe selector in the top-left of the chart to switch between 1 minute, 5 minutes, 1 hour, 1 day and more. Click the current timeframe and choose a new one from the dropdown.",
+    "category": "Billing",
+    "folder": "Funding"
+  },
+  {
+    "solution_id": "NEW-004",
+    "title": "What is economic data?",
+    "description_text": "Economic data are data points that describe the state of the country's economy as a whole (GDP, Inflation Rate), the state of a particular industry (Steel Production), or a system (ICU Beds).  At the moment, 300 metrics are available for 200 countries.  A complete list of available data can be found here.",
+    "category": "Data, Exchanges & Data-related Issues",
+    "folder": "General information about economic data"
+  }
+]
