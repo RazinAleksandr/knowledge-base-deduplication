@@ -1,0 +1,207 @@
+name: Helplint
+description: Find duplicate and contradicting articles in your docs or knowledge base on every pull request.
+branding:
+  icon: copy
+  color: orange
+
+inputs:
+  path:
+    description: Docs folder (Markdown/MDX, searched recursively) or a JSON/CSV export, relative to the repository root.
+    default: docs
+  mode:
+    description: >-
+      changed = check only the Markdown files changed in the pull request against the rest of `path`;
+      all = scan everything. Outside pull requests, `changed` falls back to `all`.
+    default: changed
+  fail-on:
+    description: Fail the job when findings exist — conflict, duplicate, any or none.
+    default: conflict
+  llm:
+    description: >-
+      LLM review of candidate pairs (finds contradictions, tells duplicates from related articles): none, anthropic or openai.
+      Give the key with `api-key` or as ANTHROPIC_API_KEY / OPENAI_API_KEY in the step's env.
+    default: none
+  llm-model:
+    description: LLM model id (default claude-haiku-5-5 / gpt-5-mini).
+    default: ''
+  api-key:
+    description: API key for the LLM provider — pass a secret (for example secrets.ANTHROPIC_API_KEY). Never printed; masked in logs.
+    default: ''
+  threshold:
+    description: Similarity threshold 0..1 (default calibrated for the model).
+    default: ''
+  model:
+    description: Embedding model (runs locally on the runner; cached between runs).
+    default: Xenova/multilingual-e5-small
+  comment:
+    description: >-
+      true = post the Markdown report as a pull-request comment, updating the previous Helplint comment instead of adding a new one
+      (needs `pull-requests: write`). No comment is created while there is nothing to report.
+    default: 'true'
+  github-token:
+    description: Token for reading the pull-request files and commenting.
+    default: ${{ github.token }}
+
+outputs:
+  conflicts:
+    description: Number of conflicting article pairs found.
+    value: ${{ steps.run.outputs.conflicts }}
+  duplicates:
+    description: Number of duplicate article pairs found.
+    value: ${{ steps.run.outputs.duplicates }}
+  report:
+    description: Path to the Markdown report.
+    value: ${{ steps.run.outputs.report }}
+  report-json:
+    description: Path to the JSON report.
+    value: ${{ steps.run.outputs.report-json }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+
+    - name: Install Helplint
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: npm ci --omit=dev --no-audit --no-fund --loglevel=error
+
+    - name: Cache the embedding model
+      uses: actions/cache@v4
+      with:
+        path: ${{ runner.temp }}/helplint-models
+        key: helplint-model-${{ runner.os }}-${{ inputs.model }}
+
+    - name: Run Helplint
+      id: run
+      shell: bash
+      env:
+        HELPLINT: ${{ github.action_path }}/cli/helplint.mjs
+        HELPLINT_CACHE_DIR: ${{ runner.temp }}/helplint-models
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_MODE: ${{ inputs.mode }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_LLM: ${{ inputs.llm }}
+        INPUT_LLM_MODEL: ${{ inputs.llm-model }}
+        INPUT_API_KEY: ${{ inputs.api-key }}
+        INPUT_THRESHOLD: ${{ inputs.threshold }}
+        INPUT_MODEL: ${{ inputs.model }}
+        GH_TOKEN: ${{ inputs.github-token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      run: |
+        set -euo pipefail
+        out="$RUNNER_TEMP/helplint"
+        mkdir -p "$out"
+        args=(--fail-on "$INPUT_FAIL_ON" --out "$out/report.md" --out "$out/report.json" --out "$out/report.txt"
+              --link-base "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$HEAD_SHA/")
+        if [ -n "$INPUT_MODEL" ]; then args+=(--model "$INPUT_MODEL"); fi
+        if [ -n "$INPUT_THRESHOLD" ]; then args+=(--threshold "$INPUT_THRESHOLD"); fi
+
+        case "$INPUT_LLM" in
+          anthropic|openai)
+            keyvar=ANTHROPIC_API_KEY
+            if [ "$INPUT_LLM" = openai ]; then keyvar=OPENAI_API_KEY; fi
+            if [ -n "$INPUT_API_KEY" ]; then
+              echo "::add-mask::$INPUT_API_KEY"
+              export "$keyvar=$INPUT_API_KEY"
+            fi
+            if [ -z "${!keyvar:-}" ]; then
+              # e.g. pull requests from forks, which get no secrets: still run, just without the LLM
+              echo "::warning title=Helplint::llm is $INPUT_LLM but no API key was given (api-key input or $keyvar env) — running without the LLM review."
+            else
+              args+=(--llm "$INPUT_LLM")
+              if [ -n "$INPUT_LLM_MODEL" ]; then args+=(--llm-model "$INPUT_LLM_MODEL"); fi
+            fi
+            ;;
+          none|'')
+            if [ "$INPUT_FAIL_ON" = conflict ]; then
+              echo "::notice title=Helplint::Without an LLM (llm: anthropic or openai) conflicts are only detected when near-identical sentences state different numbers."
+            fi
+            ;;
+          *) echo "::error title=Helplint::llm must be none, anthropic or openai (got '$INPUT_LLM')"; exit 2 ;;
+        esac
+
+        mode="$INPUT_MODE"
+        if [ "$mode" = changed ] && [ -z "$PR_NUMBER" ]; then
+          echo "::notice title=Helplint::Not a pull request — scanning all of $INPUT_PATH."
+          mode=all
+        fi
+
+        code=0
+        case "$mode" in
+          changed)
+            if ! gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" \
+                 --jq '.[] | select(.status != "removed") | .filename' > "$out/changed.txt"; then
+              echo "::warning title=Helplint::Could not list the pull-request files through the API; falling back to git diff."
+              git fetch --no-tags --depth=1 origin "$BASE_SHA"
+              git diff --name-only --diff-filter=d "$BASE_SHA" HEAD > "$out/changed.txt"
+            fi
+            node "$HELPLINT" check --files-from "$out/changed.txt" --against "$INPUT_PATH" "${args[@]}" || code=$?
+            ;;
+          all)
+            node "$HELPLINT" scan "$INPUT_PATH" "${args[@]}" || code=$?
+            ;;
+          *) echo "::error title=Helplint::mode must be changed or all (got '$INPUT_MODE')"; exit 2 ;;
+        esac
+        if [ "$code" -gt 1 ]; then exit "$code"; fi
+
+        cat "$out/report.txt"
+        cat "$out/report.md" >> "$GITHUB_STEP_SUMMARY"
+        node -e 'const r = require(process.argv[1]); console.log(`conflicts=${r.counts.conflicts}\nduplicates=${r.counts.duplicates}`)' "$out/report.json" >> "$GITHUB_OUTPUT"
+        {
+          echo "report=$out/report.md"
+          echo "report-json=$out/report.json"
+          echo "exit-code=$code"
+        } >> "$GITHUB_OUTPUT"
+
+    - name: Comment on the pull request
+      if: inputs.comment == 'true' && github.event.pull_request.number && steps.run.outputs.report
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        REPORT: ${{ steps.run.outputs.report }}
+        CONFLICTS: ${{ steps.run.outputs.conflicts }}
+        DUPLICATES: ${{ steps.run.outputs.duplicates }}
+      run: |
+        set -euo pipefail
+        body="$RUNNER_TEMP/helplint/comment.md"
+        # hidden marker = how the previous Helplint comment is found; GitHub comments are limited to 65536 characters
+        node -e '
+          const fs = require("fs");
+          let s = fs.readFileSync(process.argv[1], "utf8");
+          if (s.length > 60000) s = s.slice(0, 60000) + "\n\n… report truncated — the full report is in the job summary.\n";
+          fs.writeFileSync(process.argv[2], "<!-- helplint-report -->\n" + s);
+        ' "$REPORT" "$body"
+        id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" \
+               --jq '.[] | select(.body | contains("<!-- helplint-report -->")) | .id' | tail -n 1) || id=''
+        if [ -n "$id" ]; then
+          if gh api --method PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$body" > /dev/null; then
+            echo "Updated Helplint comment $id"
+          else
+            echo "::warning title=Helplint::Could not update the pull-request comment (the job needs pull-requests: write)."
+          fi
+        elif [ "${CONFLICTS:-0}" != 0 ] || [ "${DUPLICATES:-0}" != 0 ]; then
+          if gh api --method POST "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" -F body=@"$body" > /dev/null; then
+            echo "Posted the Helplint comment"
+          else
+            echo "::warning title=Helplint::Could not comment on the pull request (the job needs pull-requests: write)."
+          fi
+        else
+          echo "Nothing to report and no earlier Helplint comment — not commenting."
+        fi
+
+    - name: Fail on findings
+      if: steps.run.outputs.exit-code == '1'
+      shell: bash
+      env:
+        FAIL_ON: ${{ inputs.fail-on }}
+        CONFLICTS: ${{ steps.run.outputs.conflicts }}
+        DUPLICATES: ${{ steps.run.outputs.duplicates }}
+      run: |
+        echo "::error title=Helplint::Found $CONFLICTS conflict(s) and $DUPLICATES duplicate(s) (fail-on: $FAIL_ON). See the job summary for the report."
+        exit 1

@@ -1,0 +1,5118 @@
+{
+ "model": "claude-haiku-5-5",
+ "embeddingModel": "Xenova/multilingual-e5-small",
+ "generatedAt": "2026-11-25T23:46:56.116Z",
+ "pairs": [
+  {
+   "a": "KB-1006",
+   "b": "KB-1100",
+   "similarity": 0.9883,
+   "levels": {
+    "body": 0.9825,
+    "chunk": 0.9883
+   },
+   "lexical": 0.259,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.93,
+    "reason": "Both articles explain the same web clock-in, break, and clock-out steps with the same notes on manager enablement and IP restrictions. The only differences are wording and B's explicit sign-in URL, and B is the newer article (2025-06-12 vs 2022-03-08).",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1100"
+   }
+  },
+  {
+   "a": "KB-1001",
+   "b": "KB-1106",
+   "similarity": 0.9825,
+   "levels": {
+    "body": 0.9781,
+    "chunk": 0.9825
+   },
+   "lexical": 0.3535,
+   "facts": [
+    {
+     "a": "Google Chrome 70 or later",
+     "b": "A screen resolution of at least 1280×720",
+     "similarity": 0.8905
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.92,
+    "reason": "Both articles list supported browsers but disagree on version policy: A accepts any Chrome 70+ or Firefox 65+ release, while B accepts only the latest two major versions. A also lists Internet Explorer 11 with limited support, whereas B says it is not supported.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Internet Explorer 11 (limited support — the drag-and-drop schedule editor is not available, use the Classic view instead)",
+      "b": "Internet Explorer is not supported."
+     },
+     {
+      "a": "Google Chrome 70 or later",
+      "b": "Google Chrome — latest two major versions"
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1074",
+   "b": "KB-1113",
+   "similarity": 0.9701,
+   "levels": {
+    "body": 0.9701,
+    "chunk": 0.9439
+   },
+   "lexical": 0.0414,
+   "facts": [
+    {
+     "a": "A QR code appears — scan it with the authenticator app, and the app starts showing a new 6-digit code every 30 seconds.",
+     "b": "Open an authenticator app (such as Google Authenticator, Microsoft Authenticator or 1Password) and scan the QR code.",
+     "similarity": 0.9248
+    },
+    {
+     "a": "Any standard app works — Google Authenticator, Microsoft Authenticator, 1Password and similar apps all support it.",
+     "b": "Two-factor authentication (2FA) adds a second step to signing in: after your password, you enter a 6-digit code from an authenticator app on your phone.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.85,
+    "reason": "Both articles explain the same 2FA setup flow (Profile, Security tab, password, QR scan, 6-digit code, 10 backup codes) with no contradicting facts. Article A adds the 30-day device memory and disable steps, while B adds how to regenerate backup codes and is newer.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1113"
+   }
+  },
+  {
+   "a": "KB-1012",
+   "b": "KB-1144",
+   "similarity": 0.9696,
+   "levels": {
+    "body": 0.9482,
+    "chunk": 0.9696
+   },
+   "lexical": 0.0284,
+   "facts": [
+    {
+     "a": "The link stays valid for 24 hours, and you can only use it once.",
+     "b": "The link is valid for 60 minutes and can only be used once.",
+     "similarity": 0.9106
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.92,
+    "reason": "Both articles explain how to reset a forgotten Rostermint password by email, with the same 10-character minimum and only-the-newest-link rule. They disagree on how long the reset link stays valid (24 hours in A, 60 minutes in B), so a customer gets a different answer depending on which article they read.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "The link stays valid for 24 hours, and you can only use it once.",
+      "b": "The link is valid for 60 minutes and can only be used once."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1122",
+   "similarity": 0.9673,
+   "levels": {
+    "body": 0.9673,
+    "chunk": 0.9331
+   },
+   "lexical": 0.0286,
+   "facts": [
+    {
+     "a": "After 90 days, the data is permanently erased and can no longer be recovered.",
+     "b": "After 30 days, all data is permanently erased from our systems, including backups, and can't be recovered.",
+     "similarity": 0.9163
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.93,
+    "reason": "Both articles explain what happens to workspace data after deletion or closure, but they give different retention periods (90 days vs 30 days) and restore windows. A customer would get a different answer depending on which article they read.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "We retain your data for 90 days after closure in case you want to come back.",
+      "b": "We keep the data for 30 days in case it was deleted by mistake"
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1132",
+   "similarity": 0.9659,
+   "levels": {
+    "body": 0.9659,
+    "chunk": 0.9496
+   },
+   "lexical": 0.0442,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "Your published shifts for the next 8 weeks, with location, position and shift notes",
+     "similarity": 0.8927
+    },
+    {
+     "a": "Once connected, every shift your manager publishes for you over the next 8 weeks is added, including the location and any notes.",
+     "b": "Changes and cancellations, within about 15 minutes",
+     "similarity": 0.8909
+    }
+   ],
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.9,
+    "reason": "Both articles explain how to connect Rostermint shifts to Google Calendar with the same sync scope: 8 weeks, 15-minute updates, one-way sync, optional time off, and disconnect behavior. Article B is newer and adds position, all-day time-off events, and open shifts are excluded.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1132"
+   }
+  },
+  {
+   "a": "KB-1141",
+   "b": "KB-1142",
+   "similarity": 0.9635,
+   "levels": {
+    "body": 0.9635,
+    "chunk": 0.952
+   },
+   "lexical": 0.0304,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.85,
+    "reason": "Both explain the same task: approve hours, add Payroll ID under People → Pay, then export CSV or Excel from Timesheets using the Summary or Detailed layout. Article A is newer (2025-10-20) and more complete on export steps and leave columns, while B adds only a framing and a recommendation for Summary.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1141"
+   }
+  },
+  {
+   "a": "KB-1025",
+   "b": "KB-1127",
+   "similarity": 0.9633,
+   "levels": {
+    "body": 0.9633,
+    "chunk": 0.944
+   },
+   "lexical": 0.1296,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.86,
+    "reason": "Both explain the same upgrade flow (Settings → Billing → Change plan → Pro or Business, monthly or annual) with the same permissions and proration. Article B is newer (2025-02-18) and more complete, adding prices and trial-upgrade details, while A only adds a suggestion to start a Pro trial.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1127"
+   }
+  },
+  {
+   "a": "KB-1010",
+   "b": "KB-1102",
+   "similarity": 0.9617,
+   "levels": {
+    "body": 0.9617,
+    "chunk": 0.952
+   },
+   "lexical": 0.2127,
+   "facts": [
+    {
+     "a": "The minimum is 200 meters; we recommend 300 m or more for large sites.",
+     "b": "You can choose anything from 100 to 1,000 meters; the default is 150 m.",
+     "similarity": 0.8877
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.93,
+    "reason": "Both articles explain how to set up a mobile clock-in location restriction, but they give different radius limits: A sets a 200 m minimum, while B allows 100 m with a 150 m default. The menu paths also differ (Admin > Preferences vs.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "The minimum is 200 meters; we recommend 300 m or more for large sites.",
+      "b": "You can choose anything from 100 to 1,000 meters; the default is 150 m."
+     },
+     {
+      "a": "Click Admin in the top-right corner and choose Preferences.",
+      "b": "Go to Settings → Locations and select the location."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1013",
+   "b": "KB-1182",
+   "similarity": 0.9587,
+   "levels": {},
+   "lexical": 0.0094,
+   "facts": [
+    {
+     "a": "The Rostermint app requires iOS 14 or later.",
+     "b": "Requires iOS 16 or later.",
+     "similarity": 0.9587
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.9,
+    "reason": "Both articles state the minimum iOS version for the Rostermint iPhone app, and they disagree: iOS 14 in KB-1013 (updated 2023) versus iOS 16 in KB-1182 (updated 2026). KB-1182 is the newer article, so KB-1013's requirement is likely outdated and should be corrected.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "The Rostermint app requires iOS 14 or later.",
+      "b": "Requires iOS 16 or later."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1182",
+   "similarity": 0.9583,
+   "levels": {
+    "body": 0.9583,
+    "chunk": 0.9373
+   },
+   "lexical": 0.0221,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A is a first-week onboarding guide for employees, and Article B is a detailed guide to downloading and signing in to the mobile apps. Both mention getting the app from the App Store or Google Play, but they answer different questions and neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1063",
+   "b": "KB-1126",
+   "similarity": 0.9567,
+   "levels": {
+    "body": 0.9567,
+    "chunk": 0.9426
+   },
+   "lexical": 0.0565,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.87,
+    "reason": "Both articles give the same steps for submitting a time-off request in the app: choose leave type, dates, optional note, then Submit, with the same approval notifications. Article B is newer (2025-03-10) and adds the web option, the shift-conflict warning, and how balance hours are calculated.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1126"
+   }
+  },
+  {
+   "a": "KB-1057",
+   "b": "KB-1091",
+   "similarity": 0.9537,
+   "levels": {
+    "body": 0.9269,
+    "chunk": 0.9537
+   },
+   "lexical": 0.0357,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.6,
+    "reason": "Both explain the same shift-swap rules: same location and position, the shift stays yours until approval, requests expire at shift start, and admins can turn off manager approval. KB-1091 is newer and fully covers KB-1057's content, adding the Trade/Offer steps and cancellation.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1091"
+   }
+  },
+  {
+   "a": "KB-1099",
+   "b": "KB-1165",
+   "similarity": 0.9522,
+   "levels": {
+    "body": 0.9453,
+    "chunk": 0.9522
+   },
+   "lexical": 0.0285,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover location access for clock-in in the same product area, but A explains how to grant location permission while B troubleshoots why the app reports being outside the clock-in area. Both should stay, and B's precise-location advice is consistent with A.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1132",
+   "b": "KB-1177",
+   "similarity": 0.9512,
+   "levels": {
+    "body": 0.9512,
+    "chunk": 0.9306
+   },
+   "lexical": 0.0172,
+   "facts": [
+    {
+     "a": "Your published shifts for the next 8 weeks, with location, position and shift notes",
+     "b": "Changes usually reach Google Calendar within 15 minutes.",
+     "similarity": 0.9046
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to connect and configure Google Calendar sync, while Article B troubleshoots shifts that don't appear or sync. Both state changes reach the calendar within about 15 minutes, so the flagged \"8 weeks\" and \"15 minutes\" sentences don't contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1074",
+   "b": "KB-1098",
+   "similarity": 0.9509,
+   "levels": {
+    "body": 0.9509
+   },
+   "lexical": 0.0097,
+   "facts": [
+    {
+     "a": "A QR code appears — scan it with the authenticator app, and the app starts showing a new 6-digit code every 30 seconds.",
+     "b": "On the code screen, click Use a backup code and enter one of the 10 codes you saved when you set up 2FA.",
+     "similarity": 0.8997
+    },
+    {
+     "a": "Any standard app works — Google Authenticator, Microsoft Authenticator, 1Password and similar apps all support it.",
+     "b": "If you can't get a 2FA code, here's how to get back into your account.",
+     "similarity": 0.8972
+    },
+    {
+     "a": "Devices you've already used are remembered for 30 days.",
+     "b": "For your security, we'll verify your identity before removing 2FA, which can take up to two business days.",
+     "similarity": 0.8956
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover 2FA in Rostermint, but A explains how to set up and disable 2FA while B explains how to recover access after losing the authenticator app. The 10 backup codes are mentioned consistently in both, and nothing contradicts, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1068",
+   "b": "KB-1134",
+   "similarity": 0.9504,
+   "levels": {
+    "body": 0.9504,
+    "chunk": 0.9408
+   },
+   "lexical": 0.0125,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A explains how to set up shift reminders and send a test reminder, while Article B troubleshoots push notifications that are not arriving. Both cover iOS notification settings without contradicting each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1118",
+   "similarity": 0.9501,
+   "levels": {
+    "chunk": 0.9501
+   },
+   "lexical": 0.0082,
+   "facts": [
+    {
+     "a": "Each employee gets a push notification 60 minutes before their shift starts.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.8883
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both are in the Scheduling area, but A covers reminders for assigned shifts (60 minutes before) while B covers posting and claiming open shifts. The 24-hour figure in B is a separate reminder for unclaimed open shifts, so the two statements do not conflict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1160",
+   "similarity": 0.9492,
+   "levels": {
+    "body": 0.9492,
+    "chunk": 0.9252
+   },
+   "lexical": 0.0301,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.9,
+    "reason": "Both articles explain how to publish a weekly schedule, the same notification options, adding a note, and publishing up to eight weeks at once, with no contradictions. B is newer and more structured, while A adds a tip about checking warning icons before publishing.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1160"
+   }
+  },
+  {
+   "a": "KB-1124",
+   "b": "KB-1148",
+   "similarity": 0.9492,
+   "levels": {
+    "body": 0.9492
+   },
+   "lexical": 0.0195,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains why a payment failed and the retry policy, while Article B explains how to change the payment method. Both share the Settings → Billing path and the automatic retry after an update, but neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1096",
+   "b": "KB-1162",
+   "similarity": 0.9491,
+   "levels": {
+    "body": 0.9491,
+    "chunk": 0.9359
+   },
+   "lexical": 0.0239,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A defines the four roles and how to change a person's role, while Article B explains how Admins customize Manager permissions under Settings → Roles & permissions. They cover different tasks in the same roles area, and the statements that overlap (Admins can adjust Manager rights, Owner-only workspace deleti…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1027",
+   "b": "KB-1135",
+   "similarity": 0.9487,
+   "levels": {
+    "body": 0.9487,
+    "chunk": 0.9417
+   },
+   "lexical": 0.0404,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.85,
+    "reason": "Both explain how Admins create a personal API token in Settings → API and that a lost token must be revoked and replaced. Article B is newer (2025-10-13) and more complete (scopes, expiry options, usage), while A adds only the Pro/Business plan requirement and an FAQ-style title.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1135"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1177",
+   "similarity": 0.9476,
+   "levels": {
+    "body": 0.9476,
+    "chunk": 0.9291
+   },
+   "lexical": 0.0028,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A explains how to connect Google Calendar and what syncs, while Article B troubleshoots shifts that don't appear or stopped syncing. Both use the same Profile → Calendar sync path and the same 15-minute timing without contradicting each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1040",
+   "b": "KB-1151",
+   "similarity": 0.9474,
+   "levels": {
+    "body": 0.9466,
+    "chunk": 0.9474
+   },
+   "lexical": 0.0258,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.8,
+    "reason": "Both explain how to invite one new staff member by email or optional mobile number, choose role, location and positions, and resend an invite. Article B is newer and more complete (Admin role, 7-day link expiry, revoke, CSV import, billing note), while A's only unique point is adding the person from the schedule grid.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1151"
+   }
+  },
+  {
+   "a": "KB-1098",
+   "b": "KB-1113",
+   "similarity": 0.9466,
+   "levels": {
+    "body": 0.9466,
+    "chunk": 0.9416
+   },
+   "lexical": 0.0078,
+   "facts": [
+    {
+     "a": "On the code screen, click Use a backup code and enter one of the 10 codes you saved when you set up 2FA.",
+     "b": "Download or copy your 10 backup codes and keep them somewhere safe.",
+     "similarity": 0.9091
+    },
+    {
+     "a": "If you can't get a 2FA code, here's how to get back into your account.",
+     "b": "Two-factor authentication (2FA) adds a second step to signing in: after your password, you enter a 6-digit code from an authenticator app on your phone.",
+     "similarity": 0.9056
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers recovering access when the authenticator app or phone is lost, while Article B covers initially enabling 2FA. Both say there are 10 backup codes, which is consistent, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1046",
+   "b": "KB-1121",
+   "similarity": 0.9463,
+   "levels": {
+    "body": 0.9463,
+    "chunk": 0.9287
+   },
+   "lexical": 0.0186,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both cover Android notification settings for Rostermint and share steps such as Battery → Unrestricted. They answer different questions: A troubleshoots push notifications that don't arrive, while B sets up shift reminder channels, exact-alarm permission and reminder timing.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1128",
+   "b": "KB-1147",
+   "similarity": 0.9463,
+   "levels": {
+    "body": 0.9393,
+    "chunk": 0.9463
+   },
+   "lexical": 0.0053,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both describe adding shifts by clicking an empty cell and saving, but A covers editing, deleting and changes to published shifts, while B covers building a first schedule, navigating weeks, checking totals and publishing. The steps don't contradict each other, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1182",
+   "similarity": 0.9462,
+   "levels": {
+    "body": 0.9462
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a general product tour of the sidebar areas, while B explains how to download and sign in to the mobile apps. Both belong to the Rostermint product area but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1068",
+   "b": "KB-1121",
+   "similarity": 0.9457,
+   "levels": {
+    "body": 0.9457,
+    "chunk": 0.9362
+   },
+   "lexical": 0.0488,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover setting up shift reminders, but A is for iPhone (iOS Settings, Time Sensitive Notifications, Send test reminder) and B is for Android (notification channels, Alarms & reminders permission, battery optimization). Each article answers the same topic for a different platform, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1149",
+   "similarity": 0.9455,
+   "levels": {
+    "body": 0.9455,
+    "chunk": 0.9371
+   },
+   "lexical": 0.0278,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both cover clocking in, breaks, and clocking out, but A describes the web app and B describes the mobile app, which are different tasks on different platforms. Neither article contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1045",
+   "b": "KB-1127",
+   "similarity": 0.9449,
+   "levels": {
+    "body": 0.9449,
+    "chunk": 0.932
+   },
+   "lexical": 0.0412,
+   "facts": [
+    {
+     "a": "Pro costs $7 per active member per month when billed annually and adds time tracking, timesheets, payroll export and integrations.",
+     "b": "Pro — $6 per active member per month, billed annually, or $8 billed monthly",
+     "similarity": 0.9322
+    },
+    {
+     "a": "Business costs $10 per active member per month when billed annually and adds SSO, the audit log and advanced permissions for larger organizations.",
+     "b": "Business — $10 per active member per month, billed annually, or $12 billed monthly",
+     "similarity": 0.9182
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.93,
+    "reason": "Both articles explain how to upgrade to a paid plan and list prices, but they disagree on the Pro annual price ($7 in A, $6 in B). B is the newer article (2025-02-18 vs 2023-03-02), and A also omits the monthly prices B gives.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Pro costs $7 per active member per month when billed annually",
+      "b": "Pro — $6 per active member per month, billed annually"
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1028",
+   "b": "KB-1059",
+   "similarity": 0.9444,
+   "levels": {
+    "body": 0.9444
+   },
+   "lexical": 0.0081,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a glossary defining terms like shift, position, and swap, while Article B is a tour of the app's main areas and roles. Both belong to Getting Started and share product vocabulary, but they answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1036",
+   "similarity": 0.9433,
+   "levels": {
+    "body": 0.9433
+   },
+   "lexical": 0.0053,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a step-by-step guide to clocking in, taking breaks, and clocking out on the web app. Article B is a first-week onboarding overview that only briefly mentions clocking in from the app or a shared tablet, so the two answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1123",
+   "b": "KB-1140",
+   "similarity": 0.9424,
+   "levels": {
+    "body": 0.9424,
+    "chunk": 0.9367
+   },
+   "lexical": 0.0769,
+   "facts": [
+    {
+     "a": "Annual plans: If you request a refund within 14 days of being charged, we'll refund the full amount.",
+     "b": "You can request a full refund within 30 days of the charge.",
+     "similarity": 0.9358
+    },
+    {
+     "a": "After 14 days, annual payments are non-refundable, but you can cancel so the plan doesn't renew.",
+     "b": "This applies both to your first annual payment and to automatic renewals — so if you forgot to cancel before your plan renewed, you're covered as long as you contact us within 30 days of the renewal date.",
+     "similarity": 0.8858
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.95,
+    "reason": "Both articles cover annual-plan refunds but give different full-refund windows: 14 days in A versus 30 days in B. B also covers renewals and adds rules for removed members and the refund process, while A is older (2024-08-05 vs 2025-10-01).",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "If you request a refund within 14 days of being charged, we'll refund the full amount.",
+      "b": "You can request a full refund within 30 days of the charge."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1056",
+   "b": "KB-1164",
+   "similarity": 0.9418,
+   "levels": {
+    "body": 0.9418
+   },
+   "lexical": 0.0151,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to cancel a subscription and what happens afterward, while Article B explains how to pause a subscription for seasonal businesses. Both are in the same billing area, cover different tasks, and don't contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1079",
+   "similarity": 0.9414,
+   "levels": {
+    "body": 0.9414
+   },
+   "lexical": 0.0105,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A is a general product tour of the sidebar areas and roles, while Article B is a task guide for managers (building, publishing, handling requests, approving timesheets). They share product vocabulary and the high embedding score comes from that overlap, but they answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1033",
+   "b": "KB-1039",
+   "similarity": 0.9413,
+   "levels": {
+    "chunk": 0.9413
+   },
+   "lexical": 0.0127,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how a user deletes their personal account, while Article B explains how an Owner transfers workspace ownership. They share the workspace context, and A's Owner note points to B, but they answer different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1147",
+   "b": "KB-1160",
+   "similarity": 0.9407,
+   "levels": {
+    "body": 0.9407
+   },
+   "lexical": 0.0112,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers building shifts in the schedule grid, with publishing only as a short final step. Article B covers the publishing workflow in detail, including notification options, date-range publishing and editing after publish.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1100",
+   "similarity": 0.9406,
+   "levels": {
+    "body": 0.9406
+   },
+   "lexical": 0.0052,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a first-week onboarding overview covering invitations, the app, schedules, availability and time off, and mentions clocking in only briefly. Article B is a specific how-to for clocking in, taking breaks and clocking out in the web app, so the two cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1033",
+   "b": "KB-1037",
+   "similarity": 0.9404,
+   "levels": {
+    "body": 0.9404
+   },
+   "lexical": 0.0027,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers an individual user deleting their personal account, while Article B covers the Owner permanently closing the company workspace. They share the account-deletion topic but answer different tasks, and A even points Owners to delete the workspace, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1033",
+   "b": "KB-1122",
+   "similarity": 0.9404,
+   "levels": {
+    "body": 0.9404,
+    "chunk": 0.9274
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers deleting a personal user login, while Article B covers deleting an entire workspace and its data (Owner only). The two articles point to each other consistently: B notes member logins aren't deleted, and A says Owners must delete the workspace or transfer ownership.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1087",
+   "b": "KB-1151",
+   "similarity": 0.9403,
+   "levels": {
+    "body": 0.9403
+   },
+   "lexical": 0.0281,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers bulk importing employees from a CSV or XLSX file, while Article B covers inviting people one at a time and resending or revoking invitations. Both point to each other for their respective workflows, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1064",
+   "b": "KB-1137",
+   "similarity": 0.9393,
+   "levels": {
+    "chunk": 0.9393
+   },
+   "lexical": 0.0341,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.7,
+    "reason": "A covers voluntarily downgrading a paid plan to Free at the end of the billing period, while B covers what happens when a 14-day Pro trial ends without an upgrade. Both describe the Free-plan limits, and A says integrations are disconnected while B says they are paused with settings kept for 60 days, so the integrat…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1078",
+   "b": "KB-1160",
+   "similarity": 0.9391,
+   "levels": {
+    "body": 0.9391
+   },
+   "lexical": 0.0033,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains who can see draft shifts and how to recognize drafts, while Article B walks through publishing a schedule and choosing notification options. The two share the draft concept and do not contradict each other, but they answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1042",
+   "b": "KB-1126",
+   "similarity": 0.9387,
+   "levels": {
+    "body": 0.9387
+   },
+   "lexical": 0.0092,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers cancelling a time-off request (pending or approved), while Article B covers submitting a new request and what happens after. Both are in the same Time off folder and both should stay, though the high embedding similarity comes from shared Time off context.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1108",
+   "b": "KB-1152",
+   "similarity": 0.9386,
+   "levels": {
+    "body": 0.9386
+   },
+   "lexical": 0.0258,
+   "facts": [
+    {
+     "a": "Every Free workspace can start one 14-day trial of the Pro plan.",
+     "b": "Priority support with a 4-hour response time",
+     "similarity": 0.8951
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how to start a 14-day Pro trial, while Article B compares the Free, Pro and Business plan features. Both state the same 14-day, no-credit-card Pro trial for Free workspaces, so there is no contradiction; the 4-hour support figure in B has no counterpart in A.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1059",
+   "similarity": 0.9384,
+   "levels": {
+    "body": 0.9384
+   },
+   "lexical": 0.0204,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a first-week task guide for employees (accepting invites, clocking in, requesting time off). Article B is a product overview of all sidebar areas for every role and points readers to A, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1049",
+   "b": "KB-1151",
+   "similarity": 0.9384,
+   "levels": {
+    "body": 0.9384,
+    "chunk": 0.9374
+   },
+   "lexical": 0.0162,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.7,
+    "reason": "Both explain how to add a new team member through People > Add people, with the same fields, roles, Pending status and scheduling. B is newer and also covers resending/revoking invites, the 7-day link expiry, CSV import and billing, while A's only extra is the option to skip sending the invite and the optional pay r…",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1151"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1152",
+   "similarity": 0.9383,
+   "levels": {
+    "body": 0.9383
+   },
+   "lexical": 0.0055,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a general product tour of Rostermint's main areas, while Article B compares the Free, Pro and Business plans and their features. Both mention the same product, but they answer different questions and should both stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1034",
+   "b": "KB-1126",
+   "similarity": 0.9381,
+   "levels": {
+    "body": 0.9381,
+    "chunk": 0.9275
+   },
+   "lexical": 0.0176,
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.6,
+    "reason": "Both cover time-off requests, and B's general \"Turn off All day\" step matches A's partial-day flow. They disagree on how many hours are deducted: A says only the chosen hours are deducted for partial days, while B says deducted hours are based on usual working hours, with no partial-day exception.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Only the hours you choose are deducted from your balance.",
+      "b": "The hours deducted from your balance are based on your usual working hours, which your admin sets."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1169",
+   "similarity": 0.9379,
+   "levels": {},
+   "lexical": 0.0112,
+   "facts": [
+    {
+     "a": "Each token can make 60 requests per minute.",
+     "b": "To keep the API fast for everyone, each API token can make up to 120 requests per minute.",
+     "similarity": 0.9379
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.92,
+    "reason": "Both articles cover the same fact, the per-token request limit, but give different numbers (60 vs 120 per minute). A customer would get a different answer depending on which article they read; B is newer (2025-10-13 vs 2024-03-04), so A's figure is likely stale.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Each token can make 60 requests per minute.",
+      "b": "each API token can make up to 120 requests per minute."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1055",
+   "b": "KB-1149",
+   "similarity": 0.9378,
+   "levels": {
+    "body": 0.9378
+   },
+   "lexical": 0.0169,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers what the app does offline in general (schedule, clock-ins, breaks, sync warnings), while B is a step-by-step guide to clocking in and out with the mobile app. Both mention offline clock-ins, but neither contradicts the other, and they answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1056",
+   "b": "KB-1122",
+   "similarity": 0.9375,
+   "levels": {
+    "body": 0.9375
+   },
+   "lexical": 0.0223,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to cancel a subscription and keep the paid period, while Article B explains how to permanently delete a workspace and its data. Both mention cancellation, but they cover different tasks, and B's note that deletion cancels any active subscription does not contradict A.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1134",
+   "b": "KB-1166",
+   "similarity": 0.9375,
+   "levels": {
+    "body": 0.9375
+   },
+   "lexical": 0.0031,
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.55,
+    "reason": "Both cover notification settings, but A is an iPhone troubleshooting guide and B is a preferences guide, so they answer different questions. The in-app menu path to the notification settings differs between them (More → Notifications vs.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "In the app, go to More → Notifications and check that push is selected for the types you want.",
+      "b": "Open your Profile and go to the Notifications tab (in the app: More → Profile → Notifications)."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1095",
+   "similarity": 0.9374,
+   "levels": {
+    "chunk": 0.9374
+   },
+   "lexical": 0.0103,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both are Getting Started articles in the Rostermint onboarding area, but they cover different tasks: A is a manager's weekly workflow (build, publish, requests, attendance, timesheets), while B is an admin's workspace setup (locations, positions, team import, pay rates). Both should stay; the shared \"publish\" step i…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1045",
+   "b": "KB-1064",
+   "similarity": 0.9371,
+   "levels": {
+    "body": 0.9371
+   },
+   "lexical": 0.0094,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "KB-1045 explains how to upgrade from Free to Pro or Business, while KB-1064 explains how to downgrade back to Free and what gets switched off. They share the Billing & Plans topic and plan names but answer different tasks, and neither contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1178",
+   "similarity": 0.9369,
+   "levels": {
+    "body": 0.9369
+   },
+   "lexical": 0.0145,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "Rostermint checks your calendars every 30 minutes.",
+     "similarity": 0.9013
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers pushing published shifts from Rostermint into Google Calendar, while Article B covers reading busy times from Google Calendar into availability, and B says it does not add shifts. The 15-minute and 30-minute figures describe different sync processes, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1128",
+   "b": "KB-1160",
+   "similarity": 0.9369,
+   "levels": {
+    "body": 0.9369
+   },
+   "lexical": 0.0086,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A covers creating, editing and deleting shifts, while Article B covers publishing drafts and choosing who gets notified. Both mention drafts and notifications, but they answer different questions, so both should stay; the notification scope could be clarified in both.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1065",
+   "similarity": 0.9369,
+   "levels": {
+    "body": 0.9369
+   },
+   "lexical": 0.0026,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A explains how managers publish the weekly schedule to employees, while Article B explains how automatic shift reminders are sent and configured. Both are in the Scheduling area, but they cover different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1040",
+   "similarity": 0.9367,
+   "levels": {
+    "body": 0.9367
+   },
+   "lexical": 0.0127,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A is for employees: accepting the invitation, installing the app, checking shifts and clocking in. Article B is for managers: adding a new staff member and sending the invitation.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1079",
+   "similarity": 0.9364,
+   "levels": {
+    "body": 0.9364
+   },
+   "lexical": 0.0102,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a focused how-to for publishing the weekly schedule (notification options, notes, multi-week ranges). Article B is a manager onboarding overview that mentions publishing as one of several tasks, and it does not contradict A.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1084",
+   "b": "KB-1126",
+   "similarity": 0.9363,
+   "levels": {
+    "body": 0.9363
+   },
+   "lexical": 0.018,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to check time-off balances and their card categories, while Article B explains how to submit and track a time-off request. Both share the Time Off area and mention Pending status, but they cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1063",
+   "similarity": 0.9363,
+   "levels": {
+    "body": 0.9363
+   },
+   "lexical": 0.0159,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a first-week onboarding overview that mentions requesting time off only in one line, while Article B is a step-by-step guide to submitting a leave request in the mobile app. Both cover the Time Off feature but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1099",
+   "b": "KB-1149",
+   "similarity": 0.936,
+   "levels": {
+    "body": 0.936,
+    "chunk": 0.9304
+   },
+   "lexical": 0.0352,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how to grant location permission on iPhone and Android for geofenced clock-in, while Article B walks through the clock-in, break and clock-out steps in the app. Both mention location access, but they cover different tasks and neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1138",
+   "b": "KB-1141",
+   "similarity": 0.936,
+   "levels": {
+    "body": 0.936
+   },
+   "lexical": 0.0114,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers reviewing and approving timesheets, while Article B covers exporting approved hours to CSV or Excel for payroll. They share the Timesheets area and both say only approved hours are included in payroll, but they answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1024",
+   "b": "KB-1138",
+   "similarity": 0.9356,
+   "levels": {
+    "body": 0.9356
+   },
+   "lexical": 0.0057,
+   "facts": [
+    {
+     "a": "Admins, and Managers with the \"Edit approved timesheets\" permission, can edit an approved timesheet for up to 14 days after the end of the pay period.",
+     "b": "Pay periods lock automatically 7 days after they end.",
+     "similarity": 0.9143
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.93,
+    "reason": "Both articles state when a pay period locks, but Article A says edits are allowed up to 14 days after the period ends while Article B says it locks 7 days after. A customer would get a different deadline depending on which article they read.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "After 14 days the pay period is locked and no further changes are possible.",
+      "b": "Pay periods lock automatically 7 days after they end."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1080",
+   "b": "KB-1133",
+   "similarity": 0.9355,
+   "levels": {
+    "body": 0.9355
+   },
+   "lexical": 0.0273,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers automatic user provisioning and deactivation via SCIM, while Article B covers SAML SSO sign-in setup. Both are Business-plan security features in the same folder, and B explicitly points to SCIM for user management, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1025",
+   "b": "KB-1045",
+   "similarity": 0.9353,
+   "levels": {
+    "body": 0.9353
+   },
+   "lexical": 0.0163,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.6,
+    "reason": "Both explain the same task: switching the workspace to a paid plan via Settings → Billing → Change plan, with prorated charges. Article B adds per-member prices and billing rules that A lacks, so those details should be merged into the kept article.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1025"
+   }
+  },
+  {
+   "a": "KB-1041",
+   "b": "KB-1182",
+   "similarity": 0.9346,
+   "levels": {
+    "body": 0.9346
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Both articles are Rostermint help content, but A covers connecting the Microsoft Teams integration while B covers downloading and signing in to the iOS and Android mobile apps. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1012",
+   "b": "KB-1112",
+   "similarity": 0.9344,
+   "levels": {
+    "chunk": 0.9344
+   },
+   "lexical": 0.0318,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers resetting a forgotten password by email, while Article B covers switching to Google or Microsoft sign-in and admin restrictions. Both sit in the login area and touch on Google/Microsoft sign-in briefly, but neither contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1182",
+   "similarity": 0.9333,
+   "levels": {
+    "body": 0.9333
+   },
+   "lexical": 0.0052,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to clock in and out on the web app, while Article B explains how to download and sign in to the mobile apps. They share the product area, but answer different questions, and neither contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1100",
+   "b": "KB-1182",
+   "similarity": 0.9329,
+   "levels": {
+    "body": 0.9329
+   },
+   "lexical": 0.0026,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to clock in, take breaks and clock out in the web browser, while Article B explains how to download and sign in to the mobile apps. Both mention clocking in, but they cover different tasks and neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1009",
+   "b": "KB-1059",
+   "similarity": 0.9328,
+   "levels": {
+    "body": 0.9328
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.75,
+    "reason": "Article A explains how to connect Rostermint to Zapier and which triggers and actions are available. Article B is a general app tour that only mentions integrations in passing under Settings, so the two answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1108",
+   "b": "KB-1137",
+   "similarity": 0.9326,
+   "levels": {
+    "body": 0.9326,
+    "chunk": 0.9256
+   },
+   "lexical": 0.0096,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to start a 14-day Pro trial, while Article B explains what happens when that trial ends or is upgraded. Both use the same 14-day trial facts without contradicting each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1118",
+   "similarity": 0.9325,
+   "levels": {
+    "body": 0.9325
+   },
+   "lexical": 0.008,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a manager onboarding overview covering many tasks, while Article B explains only how to create, claim and approve open shifts. A's mention of open-shift claims in the Requests inbox is consistent with B's default manager-approval flow, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1028",
+   "b": "KB-1079",
+   "similarity": 0.9325,
+   "levels": {
+    "body": 0.9325
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a glossary defining terms like shift, open shift, draft and swap. Article B is a manager onboarding guide covering building, publishing and approving schedules, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1126",
+   "b": "KB-1183",
+   "similarity": 0.9324,
+   "levels": {
+    "body": 0.9324
+   },
+   "lexical": 0.011,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains how an employee submits a time-off request, while Article B explains how a manager reviews, approves or declines it. Both cover the same feature but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1063",
+   "similarity": 0.9323,
+   "levels": {
+    "body": 0.9269,
+    "chunk": 0.9323
+   },
+   "lexical": 0.0028,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A is an admin guide to creating leave types and accrual policies in Settings, while Article B is an employee guide to submitting a leave request in the mobile app. Both cover the Time Off area but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1012",
+   "b": "KB-1085",
+   "similarity": 0.9321,
+   "levels": {
+    "body": 0.9321
+   },
+   "lexical": 0.0168,
+   "facts": [
+    {
+     "a": "The link stays valid for 24 hours, and you can only use it once.",
+     "b": "The confirmation link is valid for 48 hours.",
+     "similarity": 0.8879
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A covers resetting a forgotten password, while Article B covers changing the sign-in email address; both stay. The 24-hour and 48-hour figures apply to different links (password reset vs. email change confirmation), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1028",
+   "b": "KB-1058",
+   "similarity": 0.9321,
+   "levels": {
+    "chunk": 0.9321
+   },
+   "lexical": 0.0114,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a glossary that briefly defines \"position\" among many other terms, while Article B is a how-to for creating positions, assigning them, setting colors and rates, and deleting them. Both belong to the same product area and should stay, since they answer different questions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1068",
+   "similarity": 0.932,
+   "levels": {
+    "chunk": 0.932
+   },
+   "lexical": 0.0186,
+   "facts": [
+    {
+     "a": "Each employee gets a push notification 60 minutes before their shift starts.",
+     "b": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "similarity": 0.899
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A describes how shift reminders work in general, with a 60-minute default and admin settings. Article B is an iPhone setup guide for notification permissions and choosing a reminder time, so the 15-minute-to-24-hour range is an option, not a contradiction of the default.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1182",
+   "similarity": 0.932,
+   "levels": {
+    "body": 0.932
+   },
+   "lexical": 0.0029,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "Requires iOS 16 or later.",
+     "similarity": 0.9308
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.9,
+    "reason": "Article A (2021) tells Windows users to download and install the Rostermint desktop app, while Article B (2026) says that app was discontinued in March 2023 and is no longer available. The iOS 16 and Windows 10 requirements are for different platforms and do not conflict.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Download the installer from rostermint.example/download.",
+      "b": "The Windows desktop app was discontinued in March 2023 and is no longer available or supported."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1056",
+   "similarity": 0.9318,
+   "levels": {
+    "body": 0.9318
+   },
+   "lexical": 0.0055,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers permanently closing and deleting the whole workspace, with a 90-day restore window. Article B covers cancelling the subscription while keeping the workspace and data on the Free plan.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1046",
+   "b": "KB-1134",
+   "similarity": 0.9317,
+   "levels": {
+    "body": 0.9317
+   },
+   "lexical": 0.0312,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover push notifications not arriving, but for different platforms: Android (battery optimization, Data saver, Google Play services) versus iPhone (iOS Focus modes, Scheduled Summary, Background App Refresh). The platform-specific steps are not interchangeable, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1100",
+   "b": "KB-1149",
+   "similarity": 0.9316,
+   "levels": {
+    "body": 0.9307,
+    "chunk": 0.9316
+   },
+   "lexical": 0.0474,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover clocking in and out in the same Time Clock feature, but through different channels: A uses the web app, B uses the mobile app with location, selfie and offline options. The articles do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1135",
+   "similarity": 0.9316,
+   "levels": {
+    "body": 0.9316
+   },
+   "lexical": 0.0087,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is an API overview covering base URL, first request, and rate limits, while Article B is a step-by-step guide to creating and scoping a personal token. They cover different tasks in the same area, and their Settings → API instructions agree, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1145",
+   "similarity": 0.9316,
+   "levels": {
+    "body": 0.9316
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a manager onboarding overview covering scheduling, publishing, requests and timesheets, while Article B is an employee guide to reporting a sick day. Both mention time-off and shifts, but they answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1103",
+   "similarity": 0.9315,
+   "levels": {
+    "body": 0.9315
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Both cover the Rostermint Time Clock, but A explains how employees clock in, take breaks and clock out on the web, while B explains what the system does when someone forgets to clock out (auto clock-out after 4 hours or 12 hours). They answer different questions and do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1145",
+   "similarity": 0.9315,
+   "levels": {
+    "body": 0.9315
+   },
+   "lexical": 0.0028,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are about Rostermint for employees, but A is a first-week onboarding overview while B explains how to report a sick day. Article A only mentions planned time off briefly, and B covers a different task, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1059",
+   "similarity": 0.9313,
+   "levels": {
+    "body": 0.9313
+   },
+   "lexical": 0.0082,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a step-by-step guide to clocking in, taking breaks and clocking out on the web. Article B is a general product tour that only mentions the Time Clock in one line among other sidebar areas, so they cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1019",
+   "b": "KB-1117",
+   "similarity": 0.9311,
+   "levels": {
+    "body": 0.9311,
+    "chunk": 0.9289
+   },
+   "lexical": 0.0277,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Both cover billing for added members with prorated charges on monthly and annual plans, and they do not contradict each other. Article A explains proration in general (upgrades, plan switches, no cash refunds), while Article B explains who counts as a billable member and how deactivation affects charges.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1040",
+   "b": "KB-1079",
+   "similarity": 0.931,
+   "levels": {
+    "body": 0.931
+   },
+   "lexical": 0.0053,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A explains how to add new staff and send invitations by email or text. Article B is a manager onboarding overview covering building, publishing, requests, attendance and timesheets, and does not cover invitations, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1095",
+   "b": "KB-1147",
+   "similarity": 0.931,
+   "levels": {
+    "body": 0.931
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a getting-started checklist covering workspace setup end to end, while B is a detailed how-to for building and publishing a weekly schedule. Both steps agree (click an empty cell to add shifts, publish to share), so neither contradicts the other and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1009",
+   "b": "KB-1041",
+   "similarity": 0.9307,
+   "levels": {
+    "body": 0.9307
+   },
+   "lexical": 0.0257,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are Rostermint integration guides with similar boilerplate, but they cover different tools: Zapier automation triggers and actions versus the Microsoft Teams app setup and features. Both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1059",
+   "similarity": 0.9307,
+   "levels": {
+    "body": 0.9307
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.8,
+    "reason": "Article A is a how-to for connecting Google Calendar sync, while Article B is a general product tour of Rostermint's sidebar areas. B mentions \"integrations\" only as a Settings item and does not cover calendar sync, so the high embedding score reflects shared product vocabulary rather than overlapping answers.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1009",
+   "b": "KB-1029",
+   "similarity": 0.9307,
+   "levels": {
+    "body": 0.9307
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are Integrations & API articles about connecting Rostermint to a third-party app, but one covers Zapier automation workflows and the other covers personal Google Calendar sync. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1025",
+   "b": "KB-1108",
+   "similarity": 0.9306,
+   "levels": {
+    "body": 0.9306
+   },
+   "lexical": 0.0385,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers paying for and changing to a paid plan (Pro or Business), while Article B covers starting a 14-day free Pro trial. Both mention the trial only in passing and do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1084",
+   "b": "KB-1183",
+   "similarity": 0.9306,
+   "levels": {
+    "body": 0.9306
+   },
+   "lexical": 0.0036,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how employees check their time-off balance (Available, Scheduled, Used, Pending), while Article B explains how managers approve or decline incoming requests. Both are in the Time off area but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1041",
+   "similarity": 0.9305,
+   "levels": {
+    "body": 0.9305,
+    "chunk": 0.9267
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.7,
+    "reason": "Both cover Rostermint, but A is a first-week guide for employees (invites, app setup, shifts, time off), while B explains connecting the Microsoft Teams integration for admins. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1147",
+   "similarity": 0.9304,
+   "levels": {
+    "body": 0.9304
+   },
+   "lexical": 0.0323,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a manager onboarding overview covering many tasks (scheduling, requests, attendance, timesheets), while B is a step-by-step guide to building and publishing a first schedule. The scheduling and publishing steps overlap, but neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1182",
+   "similarity": 0.9301,
+   "levels": {
+    "body": 0.9301
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.9,
+    "reason": "Article A explains syncing shifts to Google Calendar, while Article B covers downloading and signing in to the mobile apps. They share the Rostermint product name but answer different questions, so the high embedding score reflects boilerplate wording rather than overlapping content.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1079",
+   "similarity": 0.93,
+   "levels": {
+    "body": 0.93
+   },
+   "lexical": 0.0077,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are Getting Started guides for the same Rostermint product, but A covers employee tasks (accepting invites, checking shifts, clocking in, requesting time off) while B covers manager tasks (building and publishing schedules, handling requests, approving timesheets). They answer different questions for different…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1112",
+   "b": "KB-1144",
+   "similarity": 0.9299,
+   "levels": {
+    "chunk": 0.9299
+   },
+   "lexical": 0.015,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers switching sign-in to Google or Microsoft and admin restrictions, while article B covers resetting a forgotten Rostermint password via an emailed link. Both are in the login area, but they answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1091",
+   "similarity": 0.9299,
+   "levels": {
+    "body": 0.9299
+   },
+   "lexical": 0.0087,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a manager onboarding overview covering schedule building, publishing, requests, attendance and timesheets. Article B is a how-to for employees swapping shifts with coworkers; A only mentions swap requests in passing, so they cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1085",
+   "b": "KB-1112",
+   "similarity": 0.9298,
+   "levels": {
+    "body": 0.9298
+   },
+   "lexical": 0.0201,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to change the sign-in email address, while article B explains how to switch to Google or Microsoft sign-in. B mentions changing the email first only as a prerequisite for mismatched addresses, and neither article contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1014",
+   "b": "KB-1052",
+   "similarity": 0.9297,
+   "levels": {
+    "body": 0.9297
+   },
+   "lexical": 0.0119,
+   "facts": [
+    {
+     "a": "Rostermint recognizes it as a split shift when the gap between the two is longer than the break you've set as a maximum unpaid break (by default 60 minutes).",
+     "b": "A common setup is a paid 15-minute rest break and an unpaid 30-minute meal break.",
+     "similarity": 0.8902
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how to schedule a split shift as two shifts on one day, while Article B explains how to configure break rules under Settings → Time Clock → Breaks. The 60-minute default in A and the 15/30-minute examples in B are different facts about different features, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1036",
+   "similarity": 0.9297,
+   "levels": {
+    "body": 0.9297
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how to connect Google Calendar sync for shifts, while Article B is a first-week onboarding overview for employees. Both concern the Rostermint employee experience, but they cover different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1010",
+   "b": "KB-1149",
+   "similarity": 0.9296,
+   "levels": {
+    "chunk": 0.9296
+   },
+   "lexical": 0.0136,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is an admin guide for setting up location restrictions (radius, pin, blocking rules), while Article B is an employee guide for clocking in, breaks and clocking out with the mobile app. They share the clock-in location feature but answer different tasks, and neither contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1108",
+   "b": "KB-1127",
+   "similarity": 0.9294,
+   "levels": {
+    "body": 0.9294
+   },
+   "lexical": 0.0313,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers starting a 14-day free Pro trial with no card needed, while Article B covers upgrading to a paid Pro or Business plan with prices and billing steps. The two share the Billing/plan topic but answer different questions, and B's mention of ending a trial on upgrade is consistent with A.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1045",
+   "b": "KB-1117",
+   "similarity": 0.9292,
+   "levels": {
+    "body": 0.9292
+   },
+   "lexical": 0.0055,
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.7,
+    "reason": "Both cover how deactivated members are billed, but A says they are never billed while B says monthly plans still charge them for the month they were deactivated. A also states Pro and Business prices, which B does not, so that is not a conflict.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Deactivated members and pending invitations aren't billed.",
+      "b": "If you deactivate someone during the month, they're still billed for that month but not for the next one."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1063",
+   "b": "KB-1145",
+   "similarity": 0.9291,
+   "levels": {
+    "body": 0.9291
+   },
+   "lexical": 0.003,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both sit in the Time off area of the Rostermint app, but A covers submitting a planned leave request for manager approval, while B covers reporting a sick day from a shift. The two tasks are separate and neither article contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1067",
+   "b": "KB-1117",
+   "similarity": 0.9291,
+   "levels": {
+    "body": 0.9291
+   },
+   "lexical": 0.0027,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers the Free plan's 5-member limit and what happens when it is reached, while Article B covers how Pro and Business are billed per active member. Both say deactivated members don't count, but A counts pending invitations toward the Free limit and B excludes them from billing, which applies to different…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1045",
+   "b": "KB-1108",
+   "similarity": 0.929,
+   "levels": {
+    "body": 0.929
+   },
+   "lexical": 0.0272,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers upgrading from Free to a paid Pro or Business plan with pricing and billing, while Article B covers starting a 14-day free Pro trial with no card needed. Both mention Pro features, but they answer different tasks and do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1149",
+   "b": "KB-1165",
+   "similarity": 0.9289,
+   "levels": {
+    "body": 0.9289
+   },
+   "lexical": 0.0412,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to clock in and out with the mobile app, while Article B troubleshoots the specific \"outside the clock-in area\" error. They share the clock-in topic but answer different questions, and A links to B, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1046",
+   "b": "KB-1166",
+   "similarity": 0.9289,
+   "levels": {
+    "body": 0.9289
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A troubleshoots Android phone settings when push notifications don't arrive, while Article B explains how to choose notification types and quiet hours in the Rostermint profile. Both cover notifications but answer different questions, and B points to the push articles for device issues.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1121",
+   "b": "KB-1166",
+   "similarity": 0.9288,
+   "levels": {
+    "body": 0.9288
+   },
+   "lexical": 0.0029,
+   "facts": [
+    {
+     "a": "Back in the app, go to ⋮ → Settings → Shift reminders and pick a time from 15 minutes to 24 hours before your shift.",
+     "b": "Urgent notifications, like a shift being cancelled within the next 12 hours, still come through.",
+     "similarity": 0.8855
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is an Android setup guide for shift reminders (notification channel, exact-alarm permission, battery settings, reminder lead time). Article B covers the general notification preferences per type, quiet hours and email/push choices.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1006",
+   "b": "KB-1081",
+   "similarity": 0.9287,
+   "levels": {
+    "body": 0.9287
+   },
+   "lexical": 0.0097,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover the Rostermint Time Clock, but A explains how employees clock in, break and out on the web, while B explains how admins restrict early clock-ins and late clock-outs in Settings. They answer different questions and do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1147",
+   "similarity": 0.9286,
+   "levels": {
+    "body": 0.9286
+   },
+   "lexical": 0.0074,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers publishing the finished week (notification options, notes, multi-week publishing), while article B covers creating shifts and only mentions Publish as a final step. They answer different questions and do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1095",
+   "b": "KB-1186",
+   "similarity": 0.9284,
+   "levels": {
+    "chunk": 0.9284
+   },
+   "lexical": 0.0134,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A is a first-day onboarding checklist that mentions labor cost only in one optional step, while Article B is a dedicated guide to estimating and viewing labor cost. The two cover different tasks, so both should stay, and A could link to B.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1118",
+   "similarity": 0.9284,
+   "levels": {
+    "body": 0.9284
+   },
+   "lexical": 0.0101,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are in the Scheduling area and both involve sharing shifts with employees, but Article A covers publishing the weekly schedule and notifications, while Article B covers creating, claiming and approving open shifts. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1131",
+   "similarity": 0.9282,
+   "levels": {
+    "body": 0.9282,
+    "chunk": 0.9253
+   },
+   "lexical": 0.0436,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is a first-week onboarding overview that mentions availability in one step, while Article B is the detailed how-to for setting weekly patterns, exceptions and preferences. They share a topic but answer different questions, and neither contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1056",
+   "b": "KB-1077",
+   "similarity": 0.9282,
+   "levels": {
+    "body": 0.9282
+   },
+   "lexical": 0.0189,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both are in Billing & Plans / Subscription changes but cover different tasks: cancelling the subscription (A) versus switching between monthly and annual billing (B). Article A's suggestion to pause for a break does not conflict with B's note that annual plans can't be paused, though an editor may want to clarify th…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1085",
+   "b": "KB-1144",
+   "similarity": 0.9281,
+   "levels": {
+    "body": 0.9281,
+    "chunk": 0.9257
+   },
+   "lexical": 0.0237,
+   "facts": [
+    {
+     "a": "The confirmation link is valid for 48 hours.",
+     "b": "The link is valid for 60 minutes and can only be used once.",
+     "similarity": 0.9038
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers changing the sign-in email address, while Article B covers resetting a forgotten password. The 48-hour and 60-minute figures belong to different links (email change confirmation vs. password reset), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1068",
+   "b": "KB-1166",
+   "similarity": 0.9281,
+   "levels": {
+    "body": 0.9281
+   },
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "b": "Quiet hours: turn on Quiet hours to stop push notifications at night, for example from 22:00 to 7:00.",
+     "similarity": 0.8904
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is an iPhone setup guide for turning on shift reminders (iOS permissions, reminder timing, test notification). Article B covers the general notification preferences in the Profile tab, including per-type channels and quiet hours, and its quiet-hours example (22:00 to 7:00) doesn't contradict A's 15-minute-…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1126",
+   "b": "KB-1145",
+   "similarity": 0.928,
+   "levels": {
+    "body": 0.928
+   },
+   "lexical": 0.0081,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both sit in Leave & Availability, but A covers requesting planned time off through Time Off and manager approval, while B covers reporting an unplanned sick day from the shift. The high embedding score comes from shared process wording, not from the same question, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1045",
+   "b": "KB-1152",
+   "similarity": 0.928,
+   "levels": {
+    "body": 0.928
+   },
+   "lexical": 0.0062,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A is a how-to for upgrading from Free to a paid plan with prices, while Article B compares the Free, Pro and Business feature sets without prices. The feature descriptions for Pro and Business are consistent, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1036",
+   "b": "KB-1175",
+   "similarity": 0.928,
+   "levels": {
+    "body": 0.928
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover Rostermint, but A is an employee onboarding guide (invitation, app, shifts, time off) while B is an admin setup guide for connecting Slack. They answer different questions, and neither statement contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1138",
+   "b": "KB-1142",
+   "similarity": 0.9279,
+   "levels": {
+    "body": 0.9279
+   },
+   "lexical": 0.008,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers reviewing, editing, approving timesheets and the pay-period lock, while Article B covers the end-of-period payroll routine: matching Payroll IDs and exporting Summary or Detailed files. Both mention approval as a step, but they answer different questions and neither contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1078",
+   "similarity": 0.9278,
+   "levels": {
+    "body": 0.9278
+   },
+   "lexical": 0.0029,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover draft versus published shifts in the scheduling area, but they answer different questions: A explains how to publish and notify employees, while B explains who can see unpublished drafts. Both statements are consistent (for example, both say drafts have diagonal stripes and are hidden from employees), so…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1132",
+   "b": "KB-1178",
+   "similarity": 0.9277,
+   "levels": {
+    "chunk": 0.9277
+   },
+   "lexical": 0.0358,
+   "facts": [
+    {
+     "a": "Changes and cancellations, within about 15 minutes",
+     "b": "Rostermint checks your calendars every 30 minutes.",
+     "similarity": 0.8925
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers pushing published shifts from Rostermint into Google Calendar, while Article B covers reading busy times from Google Calendar into the manager-visible availability. The 15-minute and 30-minute intervals describe different features (shift sync vs. availability checks), so they do not contradict each…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1105",
+   "similarity": 0.9277,
+   "levels": {
+    "chunk": 0.9277
+   },
+   "lexical": 0.0093,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both cover scheduling shifts, but A explains creating recurring shifts via the Repeat setting while B explains copying a previous week's schedule. Both state that new shifts are created as drafts, which is consistent, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1002",
+   "b": "KB-1088",
+   "similarity": 0.9276,
+   "levels": {
+    "body": 0.9276
+   },
+   "lexical": 0.0388,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.6,
+    "reason": "Both cover printing or saving the schedule as PDF and share the published-shifts-only rule. A describes printing from Classic view through the browser dialog, while B describes the newer ⋯ → Export → PDF route with layout and range options, so both methods can be true at once.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1009",
+   "b": "KB-1182",
+   "similarity": 0.9273,
+   "levels": {
+    "body": 0.9273
+   },
+   "lexical": 0.0057,
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers connecting Rostermint to other apps through Zapier, while Article B covers downloading and signing in to the mobile apps. The high embedding score comes from shared product-name boilerplate, not overlapping questions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1034",
+   "b": "KB-1063",
+   "similarity": 0.9272,
+   "levels": {
+    "body": 0.9272
+   },
+   "lexical": 0.0163,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.82,
+    "reason": "Article A explains how to request partial-day leave and how admins configure it, while Article B is a general mobile-app walkthrough for submitting any leave request. B mentions partial days only in one step, and neither article contradicts the other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1111",
+   "b": "KB-1144",
+   "similarity": 0.9271,
+   "levels": {
+    "body": 0.9271
+   },
+   "lexical": 0.0152,
+   "facts": [
+    {
+     "a": "The lock lifts automatically after 15 minutes.",
+     "b": "The link is valid for 60 minutes and can only be used once.",
+     "similarity": 0.8915
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers why an account gets locked after 10 failed sign-ins and that the lock lifts after 15 minutes. Article B covers how to reset a forgotten password, including the 60-minute validity of the reset link; the two \"minutes\" figures describe different things, so they don't contradict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1175",
+   "similarity": 0.9271,
+   "levels": {
+    "body": 0.9271
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A is a general product tour of Rostermint's sidebar areas, while Article B explains how to connect Slack, post schedules there, and use the slash command. They share the product but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1118",
+   "b": "KB-1125",
+   "similarity": 0.927,
+   "levels": {
+    "chunk": 0.927
+   },
+   "lexical": 0.0105,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both are in the Scheduling category and mention open shifts, but they cover different tasks: A explains how to post and claim open shifts, while B explains adding notes and file attachments to shifts. Both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1099",
+   "b": "KB-1102",
+   "similarity": 0.927,
+   "levels": {
+    "body": 0.927
+   },
+   "lexical": 0.0084,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A tells employees how to grant location permission on iPhone and Android for clock-in. Article B tells administrators how to configure clock-in areas, radius, and outside-area rules, so the two cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1103",
+   "similarity": 0.927,
+   "levels": {
+    "body": 0.927
+   },
+   "lexical": 0.0028,
+   "facts": [
+    {
+     "a": "Each employee gets a push notification 60 minutes before their shift starts.",
+     "b": "For unscheduled shifts (no shift on the schedule), the automatic clock-out happens after 12 hours on the clock.",
+     "similarity": 0.8932
+    },
+    {
+     "a": "Managers can get a notification if someone hasn't clocked in 10 minutes after their shift started.",
+     "b": "By default this happens 4 hours after the scheduled end, and the clock-out time is set to the scheduled end time.",
+     "similarity": 0.8922
+    },
+    {
+     "a": "Employees can choose their own reminder time in the mobile app, from 15 minutes to 24 hours before the shift, or switch reminders off.",
+     "b": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "similarity": 0.8877
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers shift reminder notifications sent before a shift, while Article B covers automatic clock-out after a shift has run long. Both are in the Rostermint scheduling/time-tracking area, but they answer different questions and the numeric differences (60 minutes, 10 minutes, 4 hours, 12 hours) describe diff…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1127",
+   "b": "KB-1137",
+   "similarity": 0.9269,
+   "levels": {
+    "chunk": 0.9269
+   },
+   "lexical": 0.0261,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how to upgrade to a paid plan and lists prices, while Article B explains what happens to the workspace when the Pro trial ends without an upgrade. Both mention upgrading during a trial, but they answer different questions and do not contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1079",
+   "b": "KB-1175",
+   "similarity": 0.9269,
+   "levels": {
+    "body": 0.9269
+   },
+   "lexical": 0.0113,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A is an introduction to a manager's first-week tasks (scheduling, publishing, requests, timesheets), while Article B explains how to connect Rostermint to Slack. They share the Rostermint product area but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1148",
+   "b": "KB-1157",
+   "similarity": 0.9267,
+   "levels": {
+    "body": 0.9267
+   },
+   "lexical": 0.0338,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Both are in Billing & Plans and mention SEPA and bank transfer, but A explains how to change the payment method while B lists accepted currencies and payment methods and whether the billing currency can be changed. No statements contradict each other, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1040",
+   "b": "KB-1049",
+   "similarity": 0.9267,
+   "levels": {
+    "body": 0.9267
+   },
+   "lexical": 0.0282,
+   "verdict": {
+    "kind": "duplicate",
+    "confidence": 0.82,
+    "reason": "Both articles explain how to add a new staff member with an email or mobile invite, choose role, location and positions, and send the invite. Article B adds pay rate and the option to invite later, while Article A adds resend-invite troubleshooting, but neither contradicts the other.",
+    "model": "claude-haiku-5-5",
+    "keep": "KB-1040"
+   }
+  },
+  {
+   "a": "KB-1145",
+   "b": "KB-1149",
+   "similarity": 0.9267,
+   "levels": {
+    "body": 0.9267
+   },
+   "lexical": 0.0142,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both articles cover the Rostermint mobile app's Home tab shift flow, but A explains reporting a sick day while B explains clocking in and out. They answer different customer questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1166",
+   "similarity": 0.9266,
+   "levels": {
+    "body": 0.9266
+   },
+   "lexical": 0.0155,
+   "facts": [
+    {
+     "a": "Employees can choose their own reminder time in the mobile app, from 15 minutes to 24 hours before the shift, or switch reminders off.",
+     "b": "Urgent notifications, like a shift being cancelled within the next 12 hours, still come through.",
+     "similarity": 0.8886
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both cover notifications, but A explains how shift reminders work (timing, defaults, manager late-arrival alerts) while B explains how users choose notification channels and quiet hours. The 15 min–24 h reminder range and the 12-hour urgent-cancellation window measure different things, so they do not conflict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1024",
+   "b": "KB-1103",
+   "similarity": 0.9265,
+   "levels": {
+    "body": 0.9265
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both sit in Time Clock & Timesheets, but A covers editing an already approved timesheet, while B covers automatic clock-out for forgotten clock-outs. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1050",
+   "b": "KB-1097",
+   "similarity": 0.9264,
+   "levels": {
+    "chunk": 0.9264
+   },
+   "lexical": 0.0128,
+   "facts": [
+    {
+     "a": "Twice a month (e.g. the 1st–15th and 16th–end of month)",
+     "b": "Turn on Daily overtime and set, for example, 1.5× after 8 hours and 2× after 12 hours in one day.",
+     "similarity": 0.8905
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A explains how to set the pay period for grouping hours, while Article B explains how to configure weekly and daily overtime rules. The matching sentences are just unrelated examples (a twice-monthly schedule versus a daily overtime multiplier), so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1096",
+   "similarity": 0.9264,
+   "levels": {
+    "body": 0.9264
+   },
+   "lexical": 0.011,
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.6,
+    "reason": "Article A is a general app tour and Article B explains roles, so they mostly cover different topics. However, they disagree on what employees can see: A says employees only see their own schedule, while B says they also see the published team schedule and open shifts.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Employees only see their own schedule, timesheet and time-off; managers and admins see more.",
+      "b": "Employee — sees their own shifts, the published team schedule, open shifts, their timesheet and their time-off balance."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1175",
+   "b": "KB-1182",
+   "similarity": 0.9263,
+   "levels": {
+    "body": 0.9263
+   },
+   "lexical": 0.016,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both articles belong to the Rostermint product area, but A explains connecting Slack (channel posts, DMs, slash commands) while B explains installing and signing in to the mobile apps. The high embedding score comes from shared product boilerplate, and neither article contradicts the other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1050",
+   "b": "KB-1141",
+   "similarity": 0.9263,
+   "levels": {
+    "body": 0.9263
+   },
+   "lexical": 0.009,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to set the pay period schedule in Settings, while Article B explains how to export approved timesheets to CSV or Excel for payroll. Both sit in the Time Clock & Timesheets area and mention pay periods, but they answer different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1042",
+   "b": "KB-1063",
+   "similarity": 0.9263,
+   "levels": {
+    "body": 0.9263
+   },
+   "lexical": 0.0069,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover time off in the Rostermint app, but A explains how to cancel an existing request while B explains how to submit a new one from the mobile app. The high embedding score comes from shared procedural wording, not overlapping answers, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1033",
+   "b": "KB-1083",
+   "similarity": 0.9262,
+   "levels": {
+    "body": 0.9262
+   },
+   "lexical": 0.0158,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A tells an employee how to delete their own account and leave a workspace, while Article B tells an admin how to deactivate, reactivate, or permanently delete another member. Both touch workspace membership and employee data, but they answer different questions for different roles, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1121",
+   "b": "KB-1134",
+   "similarity": 0.9262,
+   "levels": {
+    "body": 0.9262
+   },
+   "lexical": 0.0139,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both cover notifications in Rostermint, but A configures scheduled shift reminders on Android while B troubleshoots missing push notifications on iPhone. The embedding match is high because of shared notification vocabulary, not because they answer the same question.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1013",
+   "b": "KB-1173",
+   "similarity": 0.926,
+   "levels": {
+    "body": 0.926,
+    "chunk": 0.9251
+   },
+   "lexical": 0.0394,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both cover updating the Rostermint iPhone app from the App Store, but A is a general troubleshooting sequence (iOS version, reinstall, sign-out) while B explains how to update, version checks and forced updates. The update steps do not contradict each other, so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1041",
+   "b": "KB-1175",
+   "similarity": 0.9259,
+   "levels": {
+    "body": 0.9259
+   },
+   "lexical": 0.0265,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both cover Rostermint messaging integrations, but A explains connecting Microsoft Teams and B explains connecting Slack, with different install steps and features. Each answers a different question, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1116",
+   "b": "KB-1182",
+   "similarity": 0.9258,
+   "levels": {
+    "body": 0.9258
+   },
+   "lexical": 0.0087,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to add the home screen and lock screen widget, while Article B covers downloading the app and signing in. Both are in the Rostermint mobile apps area but answer different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1059",
+   "similarity": 0.9258,
+   "levels": {
+    "body": 0.9258
+   },
+   "lexical": 0.0025,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.6,
+    "reason": "Both are Rostermint help articles, but A is a how-to for permanently closing a company workspace while B is a general product tour that only mentions workspace settings in passing. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1186",
+   "similarity": 0.9258,
+   "levels": {
+    "body": 0.9258
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A is a general welcome tour of the app's sections, while Article B explains how to estimate labor cost while scheduling. They share the Rostermint scheduling area but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1105",
+   "b": "KB-1160",
+   "similarity": 0.9257,
+   "levels": {
+    "body": 0.9257
+   },
+   "lexical": 0.0088,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A explains how to copy a previous week's shifts into a week as drafts, while Article B explains how to publish drafts and choose notifications. Both are in the Scheduling area and mention drafts, but they cover different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1024",
+   "b": "KB-1142",
+   "similarity": 0.9257,
+   "levels": {
+    "body": 0.9257
+   },
+   "lexical": 0.0082,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both articles involve approved timesheets, but A covers correcting hours after approval, while B covers the end-of-period routine for exporting hours to payroll. Neither contradicts the other, and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1008",
+   "b": "KB-1085",
+   "similarity": 0.9256,
+   "levels": {
+    "body": 0.9256
+   },
+   "lexical": 0.0106,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers changing the workspace name, logo, brand color and URL (Settings → Workspace → General), while Article B covers changing a user's sign-in email address (Profile, or People → Edit for admins). They share the account/settings area but answer different tasks, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1013",
+   "b": "KB-1036",
+   "similarity": 0.9256,
+   "levels": {
+    "chunk": 0.9256
+   },
+   "lexical": 0.0047,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both articles are about the Rostermint app, but A troubleshoots crashes and sync problems while B walks new employees through accepting an invite, setting up shifts, and clocking in. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1082",
+   "similarity": 0.9255,
+   "levels": {
+    "body": 0.9255
+   },
+   "lexical": 0.0242,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "If your company uses Microsoft 365, you can send your published shifts to your Outlook calendar.",
+     "similarity": 0.8932
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover syncing Rostermint shifts to a personal calendar, but A covers Google Calendar and B covers Outlook/Microsoft 365 plus the feed link for other apps, so they answer different setup tasks. The \"15 minutes\" update timing in A does not contradict B, which never states a refresh interval for the Outlook connec…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1091",
+   "b": "KB-1175",
+   "similarity": 0.9255,
+   "levels": {
+    "body": 0.9255
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A explains how employees swap shifts with coworkers in the app. Article B covers connecting Rostermint to Slack, with schedule posting, notifications and slash commands.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1060",
+   "b": "KB-1147",
+   "similarity": 0.9254,
+   "levels": {
+    "body": 0.9254
+   },
+   "lexical": 0.0056,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Both sit in the Scheduling > Building schedules folder, but A covers giving staff access to multiple locations and how their cross-site shifts and hours appear, while B covers creating, checking and publishing a first schedule. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1060",
+   "b": "KB-1096",
+   "similarity": 0.9254,
+   "levels": {
+    "body": 0.9254
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.75,
+    "reason": "Article A explains scheduling one employee across multiple locations, while Article B defines the Owner, Admin, Manager and Employee roles and their permissions. They share the admin/manager vocabulary but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1103",
+   "b": "KB-1149",
+   "similarity": 0.9253,
+   "levels": {
+    "body": 0.9253
+   },
+   "lexical": 0.0053,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains automatic clock-out when an employee forgets to clock out and how admins configure it. Article B covers the step-by-step mobile app clock-in, break and clock-out process, so they answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1052",
+   "b": "KB-1081",
+   "similarity": 0.9253,
+   "levels": {
+    "body": 0.9253
+   },
+   "lexical": 0.0031,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both sit in Time Clock & Timesheets, but article A covers break rules (paid/unpaid breaks, required meal breaks) while article B covers early clock-in limits for shifts. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1040",
+   "similarity": 0.9252,
+   "levels": {
+    "body": 0.9252
+   },
+   "lexical": 0,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both are in the Scheduling area of Rostermint, but A covers publishing the weekly schedule to employees while B covers adding new staff via email or SMS invitations. They answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1112",
+   "b": "KB-1133",
+   "similarity": 0.9251,
+   "levels": {
+    "body": 0.9251
+   },
+   "lexical": 0.0195,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A explains how an individual user signs in with a Google or Microsoft account, while Article B covers an admin setting up SAML SSO with an identity provider. Both are about sign-in, but they cover different tasks and audiences, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1022",
+   "b": "KB-1170",
+   "similarity": 0.9251,
+   "levels": {
+    "body": 0.9251
+   },
+   "lexical": 0.0083,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to publish and notify employees about the weekly schedule. Article B explains what the conflict warning triangles mean and how to review them, so the two cover different tasks and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1059",
+   "b": "KB-1095",
+   "similarity": 0.925,
+   "levels": {
+    "body": 0.925
+   },
+   "lexical": 0.0152,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A is a product overview tour of the sidebar areas and roles, while Article B is a step-by-step workspace setup checklist. They share the Getting Started topic and point to each other, but answer different questions, so both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1050",
+   "b": "KB-1142",
+   "similarity": 0.925,
+   "levels": {
+    "body": 0.925
+   },
+   "lexical": 0.0056,
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to configure the pay period schedule, while Article B covers the end-of-period routine of approving hours and exporting them to a payroll provider. Both touch on pay periods, but they answer different questions and both should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1082",
+   "b": "KB-1132",
+   "similarity": 0.9225,
+   "levels": {},
+   "lexical": 0.05,
+   "facts": [
+    {
+     "a": "Shifts for the next 8 weeks are added and kept up to date, just like with Google Calendar.",
+     "b": "Changes and cancellations, within about 15 minutes",
+     "similarity": 0.9225
+    },
+    {
+     "a": "If your company uses Microsoft 365, you can send your published shifts to your Outlook calendar.",
+     "b": "Your published shifts for the next 8 weeks, with location, position and shift notes",
+     "similarity": 0.9125
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers syncing shifts to Outlook (Microsoft 365) and the feed link for other apps, while B covers syncing to Google Calendar, including one-way sync and disconnecting. Both describe the same 8-week window for different calendar providers, which is not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1075",
+   "similarity": 0.9187,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "Base URL: https://api.rostermint.example/v1",
+     "similarity": 0.9187
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers installing the Windows desktop app, while Article B covers the REST API for developers. The only similar sentences (the Windows 10 requirement and the API base URL) are unrelated facts, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1013",
+   "similarity": 0.9157,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "The Rostermint app requires iOS 14 or later.",
+     "similarity": 0.9157
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A installs the Windows desktop app, while Article B troubleshoots the iPhone app, so they cover different platforms and tasks. The \"Windows 10\" and \"iOS 14\" requirements apply to different apps and do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1068",
+   "b": "KB-1132",
+   "similarity": 0.9104,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "b": "Changes and cancellations, within about 15 minutes",
+     "similarity": 0.9104
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Both cover Rostermint shifts but answer different questions: A sets up iOS notifications and shift reminder timing, while B connects Google Calendar sync. The \"15 minutes\" figures refer to different things (reminder lead time vs. sync delay), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1092",
+   "b": "KB-1144",
+   "similarity": 0.9087,
+   "levels": {},
+   "lexical": 0.0584,
+   "facts": [
+    {
+     "a": "It must be at least 10 characters long and can't be one of your last five passwords.",
+     "b": "The link is valid for 60 minutes and can only be used once.",
+     "similarity": 0.9087
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers changing a known password from the profile, while Article B covers resetting a forgotten password via an emailed link. Both state a 10-character minimum consistently, and the 60-minute link validity in B has no counterpart in A, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1125",
+   "b": "KB-1139",
+   "similarity": 0.9074,
+   "levels": {},
+   "lexical": 0.0057,
+   "facts": [
+    {
+     "a": "Files can be up to 100 MB each, and a shift can hold up to 10 attachments.",
+     "b": "Each file can be up to 25 MB.",
+     "similarity": 0.9074
+    }
+   ],
+   "verdict": {
+    "kind": "conflict",
+    "confidence": 0.93,
+    "reason": "Both cover the per-file upload limit for shift attachments but give different maximums: 100 MB in A versus 25 MB in B. B is the newer article (2025-06-30), so A's figure is likely outdated.",
+    "model": "claude-haiku-5-5",
+    "conflicts": [
+     {
+      "a": "Files can be up to 100 MB each, and a shift can hold up to 10 attachments.",
+      "b": "Each file can be up to 25 MB."
+     }
+    ]
+   }
+  },
+  {
+   "a": "KB-1135",
+   "b": "KB-1150",
+   "similarity": 0.9071,
+   "levels": {},
+   "lexical": 0.0179,
+   "facts": [
+    {
+     "a": "Choose an expiry: 30 days, 90 days, 1 year or never.",
+     "b": "Many teams rotate tokens every 90 days.",
+     "similarity": 0.9071
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A explains how to create a personal API token, while Article B covers revoking and rotating tokens, so they cover different tasks. The \"90 days\" in B is a recommended rotation practice, not an expiry limit, so it does not contradict A's expiry options.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1182",
+   "similarity": 0.9063,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Base URL: https://api.rostermint.example/v1",
+     "b": "Requires iOS 16 or later.",
+     "similarity": 0.9063
+    },
+    {
+     "a": "Format: JSON requests and responses, UTF-8",
+     "b": "Requires Android 10 or later.",
+     "similarity": 0.89
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers REST API setup (base URL, tokens, rate limits), while Article B covers installing the mobile apps and their OS requirements. Both are Rostermint product docs but answer different questions, so both should stay; the flagged \"different numbers\" pairs are about unrelated facts (API base URL vs. iOS ver…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1039",
+   "b": "KB-1085",
+   "similarity": 0.9055,
+   "levels": {},
+   "lexical": 0.0033,
+   "facts": [
+    {
+     "a": "The new Owner receives an email and must accept the transfer within 7 days.",
+     "b": "The confirmation link is valid for 48 hours.",
+     "similarity": 0.9055
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A covers transferring workspace ownership (7-day acceptance window for the new Owner), while Article B covers changing the sign-in email (48-hour confirmation link). The two 'valid for' deadlines concern different processes, so they do not contradict each other; both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1111",
+   "b": "KB-1137",
+   "similarity": 0.9052,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "The lock lifts automatically after 15 minutes.",
+     "b": "Your 14-day Pro trial ends automatically.",
+     "similarity": 0.9052
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers the 15-minute lock after failed sign-ins, and Article B covers the 14-day Pro trial ending and the fall back to Free. The matching sentences share structure, but they answer unrelated questions, so the numbers do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1118",
+   "similarity": 0.9045,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "From there, try GET /v1/shifts?location_id=...&from=2024-03-04&to=2024-03-10 to fetch a week of shifts.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.9045
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers REST API setup, authentication and rate limits for developers, while Article B covers posting and claiming open shifts on the schedule for managers and employees. The flagged sentences (a sample API query and a 24-hour push reminder) share no subject, so the numeric similarity is coincidental.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1121",
+   "b": "KB-1132",
+   "similarity": 0.9044,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Back in the app, go to ⋮ → Settings → Shift reminders and pick a time from 15 minutes to 24 hours before your shift.",
+     "b": "Changes and cancellations, within about 15 minutes",
+     "similarity": 0.9044
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains how to set up shift reminders on Android (notification channels, alarm permission, battery settings), while Article B explains how to sync published shifts to Google Calendar. The \"15 minutes\" figures are unrelated: A is the reminder lead time, and B is the sync delay for changes, so they do not c…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1107",
+   "b": "KB-1150",
+   "similarity": 0.9039,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "403 Forbidden — the token is valid but doesn't have the scope or permission for this action, or your plan doesn't include API access.",
+     "b": "Any request with that token gets 401 Unauthorized.",
+     "similarity": 0.9039
+    },
+    {
+     "a": "401 Unauthorized — the token is missing, expired or revoked.",
+     "b": "Many teams rotate tokens every 90 days.",
+     "similarity": 0.8886
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains what each API error status code means, while Article B explains how to revoke and rotate API tokens. Both mention 401 for revoked tokens, but consistently, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1150",
+   "similarity": 0.9031,
+   "levels": {},
+   "lexical": 0.0029,
+   "facts": [
+    {
+     "a": "Each token can make 60 requests per minute.",
+     "b": "Many teams rotate tokens every 90 days.",
+     "similarity": 0.9031
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers getting started with the REST API (base URL, first request, rate limits), while article B covers revoking and rotating API tokens. The flagged \"60 requests per minute\" and \"rotate every 90 days\" sentences state different facts, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1070",
+   "b": "KB-1113",
+   "similarity": 0.9029,
+   "levels": {},
+   "lexical": 0.0157,
+   "facts": [
+    {
+     "a": "People who are already signed in are asked within 24 hours.",
+     "b": "If your admin requires 2FA for the workspace, you'll be asked to set it up the next time you sign in.",
+     "similarity": 0.9029
+    },
+    {
+     "a": "Make 2FA mandatory",
+     "b": "Two-factor authentication (2FA) adds a second step to signing in: after your password, you enter a 6-digit code from an authenticator app on your phone.",
+     "similarity": 0.8953
+    },
+    {
+     "a": "The next time someone without 2FA signs in, they're asked to set it up before they can continue.",
+     "b": "Download or copy your 10 backup codes and keep them somewhere safe.",
+     "similarity": 0.8931
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.86,
+    "reason": "Article A covers how an admin requires 2FA for members (scope, exemptions, reminders, resets), while Article B covers how an individual user turns on 2FA for their own account. The \"next time you sign in\" and \"within 24 hours\" statements describe different cases and do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1103",
+   "b": "KB-1118",
+   "similarity": 0.9028,
+   "levels": {},
+   "lexical": 0.0054,
+   "facts": [
+    {
+     "a": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.9028
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A covers automatic clock-out for forgotten time entries, and Article B covers posting and claiming open shifts. The numeric sentences (20-hour shift, 24 hours before start) describe different features, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1085",
+   "b": "KB-1143",
+   "similarity": 0.9021,
+   "levels": {},
+   "lexical": 0.0069,
+   "facts": [
+    {
+     "a": "The confirmation link is valid for 48 hours.",
+     "b": "The download link is valid for 7 days.",
+     "similarity": 0.9021
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers changing the sign-in email address, and Article B covers exporting workspace data, so they answer different questions. The flagged \"48 hours\" and \"7 days\" sentences describe unrelated links (email confirmation vs. export download), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1097",
+   "b": "KB-1131",
+   "similarity": 0.902,
+   "levels": {},
+   "lexical": 0.003,
+   "facts": [
+    {
+     "a": "Turn on Daily overtime and set, for example, 1.5× after 8 hours and 2× after 12 hours in one day.",
+     "b": "You can add more than one time range per day, for example 8:00–12:00 and 17:00–22:00.",
+     "similarity": 0.902
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A covers configuring overtime rules in Time Clock settings, while Article B covers employees setting their weekly availability and exceptions. The flagged sentences are about different things (daily overtime tiers vs. multiple time ranges per day), so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1013",
+   "b": "KB-1075",
+   "similarity": 0.902,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "The Rostermint app requires iOS 14 or later.",
+     "b": "Base URL: https://api.rostermint.example/v1",
+     "similarity": 0.902
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both belong to the Rostermint product, but A troubleshoots the iPhone app (iOS version, reinstalling, signing out) while B explains getting started with the REST API (base URL, tokens, rate limits). The flagged sentences, the iOS 14 requirement and the API base URL, describe unrelated facts, so there is no contradic…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1118",
+   "similarity": 0.9019,
+   "levels": {},
+   "lexical": 0.0089,
+   "facts": [
+    {
+     "a": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.9019
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both sit in Scheduling, but A explains creating recurring shifts for a fixed weekly pattern while B explains posting open shifts for employees to claim. The flagged sentences describe different features (12-week generation vs. a 24-hour open-shift reminder), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1029",
+   "similarity": 0.9012,
+   "levels": {},
+   "lexical": 0.0062,
+   "facts": [
+    {
+     "a": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "b": "Once connected, every shift your manager publishes for you over the next 8 weeks is added, including the location and any notes.",
+     "similarity": 0.9012
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.88,
+    "reason": "Article A explains how to create recurring shifts in the scheduler, while article B explains syncing published shifts to Google Calendar. The \"12 weeks\" and \"8 weeks\" figures describe different features (recurring-shift generation vs. calendar sync window), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1030",
+   "b": "KB-1103",
+   "similarity": 0.9004,
+   "levels": {},
+   "lexical": 0.0029,
+   "facts": [
+    {
+     "a": "For example, if your head office is in Chicago and your store is in Denver, a manager in Chicago who opens the Denver schedule sees a 9:00 shift as 9:00 — Denver time.",
+     "b": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "similarity": 0.9004
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how shifts are displayed across time zones, while Article B covers automatic clock-out after a forgotten clock-out. The flagged sentences use different numbers (9:00 shift vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1111",
+   "b": "KB-1138",
+   "similarity": 0.8998,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "The lock lifts automatically after 15 minutes.",
+     "b": "Pay periods lock automatically 7 days after they end.",
+     "similarity": 0.8998
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers temporary locking of a user's sign-in account after failed attempts, while Article B covers automatic locking of pay periods after they end. The \"lock after 15 minutes\" and \"lock 7 days after\" statements concern different objects, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1132",
+   "similarity": 0.8993,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Employees can choose their own reminder time in the mobile app, from 15 minutes to 24 hours before the shift, or switch reminders off.",
+     "b": "Changes and cancellations, within about 15 minutes",
+     "similarity": 0.8993
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both cover shifts in Rostermint but answer different questions: shift reminder settings (KB-1065) versus syncing shifts to Google Calendar (KB-1132). The \"15 minutes\" figures refer to unrelated facts (reminder lead time vs. sync delay), so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1082",
+   "b": "KB-1177",
+   "similarity": 0.899,
+   "levels": {},
+   "lexical": 0.009,
+   "facts": [
+    {
+     "a": "Shifts for the next 8 weeks are added and kept up to date, just like with Google Calendar.",
+     "b": "Changes usually reach Google Calendar within 15 minutes.",
+     "similarity": 0.899
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains connecting Outlook (Microsoft 365) calendar sync and the calendar feed, while Article B troubleshoots Google Calendar sync problems. The flagged \"8 weeks\" and \"15 minutes\" sentences describe different calendar integrations, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1068",
+   "b": "KB-1118",
+   "similarity": 0.898,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.898
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers personal shift reminders on iPhone (notification setup and lead time from 15 minutes to 24 hours). Article B covers posting and claiming open shifts, with a single 24-hour reminder that goes out only while the shift is still unclaimed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1132",
+   "b": "KB-1166",
+   "similarity": 0.8968,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Changes and cancellations, within about 15 minutes",
+     "b": "Urgent notifications, like a shift being cancelled within the next 12 hours, still come through.",
+     "similarity": 0.8968
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers syncing shifts to Google Calendar, including a roughly 15-minute update lag for changes. Article B covers notification preferences, where the 12-hour window is a quiet-hours exception for urgent alerts; these are different facts about different features, so they do not conflict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1101",
+   "b": "KB-1140",
+   "similarity": 0.896,
+   "levels": {},
+   "lexical": 0.0099,
+   "facts": [
+    {
+     "a": "We review applications within 5 business days.",
+     "b": "After 30 days, annual payments are non-refundable.",
+     "similarity": 0.896
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers nonprofit and education discount eligibility and application, while Article B covers refund rules and how to request a refund. Both sit in Billing, but they answer different questions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1097",
+   "b": "KB-1103",
+   "similarity": 0.8959,
+   "levels": {},
+   "lexical": 0.006,
+   "facts": [
+    {
+     "a": "The default is overtime after 40 hours per week, paid at 1.5× the regular rate.",
+     "b": "By default this happens 4 hours after the scheduled end, and the clock-out time is set to the scheduled end time.",
+     "similarity": 0.8959
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A configures overtime thresholds and multipliers, while Article B covers automatic clock-out after a forgotten clock-out. The 40-hour and 4-hour figures govern different settings, so both can be true and both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1085",
+   "b": "KB-1108",
+   "similarity": 0.8957,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "The confirmation link is valid for 48 hours.",
+     "b": "Click Try Pro free for 14 days.",
+     "similarity": 0.8957
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.75,
+    "reason": "Article A explains how to change the sign-in email address, while Article B explains how to start a 14-day Pro trial from Billing. The 48-hour confirmation link and the 14-day trial are different facts about different tasks, so the similar-number signal is not a conflict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1082",
+   "similarity": 0.8956,
+   "levels": {},
+   "lexical": 0.0065,
+   "facts": [
+    {
+     "a": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "b": "Shifts for the next 8 weeks are added and kept up to date, just like with Google Calendar.",
+     "similarity": 0.8956
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to create recurring shifts (12-week generation window), while Article B explains syncing published shifts to Outlook (8-week sync window). The 12-week and 8-week figures describe different features, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1182",
+   "similarity": 0.8954,
+   "levels": {},
+   "lexical": 0.0049,
+   "facts": [
+    {
+     "a": "After 90 days, the data is permanently erased and can no longer be recovered.",
+     "b": "The Windows desktop app was discontinued in March 2023 and is no longer available or supported.",
+     "similarity": 0.8954
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A covers closing a company workspace and its 90-day data retention; Article B covers downloading and signing in to the mobile apps. The flagged sentence pair (data erasure after 90 days vs. discontinued Windows desktop app) is coincidental and the two statements do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1008",
+   "b": "KB-1039",
+   "similarity": 0.895,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "When you change it, the old address redirects to the new one for 90 days, so bookmarks keep working for a while.",
+     "b": "The new Owner receives an email and must accept the transfer within 7 days.",
+     "similarity": 0.895
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers changing the workspace name, logo, and URL, while Article B covers transferring workspace ownership; both sit in Admin & Workspace but answer different tasks. The 90-day URL redirect and the 7-day ownership transfer window describe different things, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1050",
+   "b": "KB-1164",
+   "similarity": 0.8947,
+   "levels": {},
+   "lexical": 0.0061,
+   "facts": [
+    {
+     "a": "Twice a month (e.g. the 1st–15th and 16th–end of month)",
+     "b": "Choose how long: 1, 2 or 3 months.",
+     "similarity": 0.8947
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.97,
+    "reason": "Article A covers setting the timesheet pay period, while B covers pausing a billing subscription. The flagged sentences only share a list-of-options format, and the numbers (twice a month vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1121",
+   "similarity": 0.8945,
+   "levels": {},
+   "lexical": 0.0137,
+   "facts": [
+    {
+     "a": "Each employee gets a push notification 60 minutes before their shift starts.",
+     "b": "Back in the app, go to ⋮ → Settings → Shift reminders and pick a time from 15 minutes to 24 hours before your shift.",
+     "similarity": 0.8945
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover shift reminders, but A explains the general default (60-minute push reminder, admin settings, manager alerts) while B is an Android setup guide for notification channels, exact-alarm permission and battery settings. The 15-minute-to-24-hour range in B is a user-selectable option, not a contradiction of A'…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1133",
+   "similarity": 0.8941,
+   "levels": {},
+   "lexical": 0.003,
+   "facts": [
+    {
+     "a": "Base URL: https://api.rostermint.example/v1",
+     "b": "Create a new SAML 2.0 application for Rostermint.",
+     "similarity": 0.8941
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.6,
+    "reason": "Article A covers getting started with the REST API (base URL, personal tokens, rate limits), while Article B covers configuring SAML SSO sign-in with an identity provider. The flagged \"Base URL\" and \"Create a new SAML 2.0 application\" sentences are unrelated, so the numeric-looking similarity is spurious and both ar…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1082",
+   "b": "KB-1166",
+   "similarity": 0.8938,
+   "levels": {},
+   "lexical": 0.0032,
+   "facts": [
+    {
+     "a": "Shifts for the next 8 weeks are added and kept up to date, just like with Google Calendar.",
+     "b": "Urgent notifications, like a shift being cancelled within the next 12 hours, still come through.",
+     "similarity": 0.8938
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers syncing shifts to Outlook or a calendar feed, and Article B covers notification preferences. The flagged sentences (8-week shift window vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1034",
+   "similarity": 0.8937,
+   "levels": {},
+   "lexical": 0.013,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "Specific hours — for example 13:00 to 17:00",
+     "similarity": 0.8937
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains admins setting up leave types and accrual policies, while B explains employees requesting partial-day leave. The matched numbers are different kinds of facts (accrual rate vs. example request hours), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1038",
+   "b": "KB-1075",
+   "similarity": 0.8937,
+   "levels": {},
+   "lexical": 0.0028,
+   "facts": [
+    {
+     "a": "If your endpoint fails or times out, we retry up to 5 times over 24 hours with increasing delays.",
+     "b": "If you go over, the API answers with 429 Too Many Requests; wait and retry.",
+     "similarity": 0.8937
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers webhook setup, signing and delivery retries, while Article B covers REST API basics, authentication and rate limits. The flagged \"retry\" sentences describe different mechanisms (webhook redelivery vs. client handling of 429 responses), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1135",
+   "b": "KB-1164",
+   "similarity": 0.8933,
+   "levels": {},
+   "lexical": 0.0059,
+   "facts": [
+    {
+     "a": "Choose an expiry: 30 days, 90 days, 1 year or never.",
+     "b": "Choose how long: 1, 2 or 3 months.",
+     "similarity": 0.8933
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A explains creating a personal API token, including its expiry options. Article B explains pausing a billing subscription, so the flagged \"how long\" sentence is about pause duration, not token expiry.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1014",
+   "b": "KB-1020",
+   "similarity": 0.8933,
+   "levels": {},
+   "lexical": 0.0033,
+   "facts": [
+    {
+     "a": "Rostermint recognizes it as a split shift when the gap between the two is longer than the break you've set as a maximum unpaid break (by default 60 minutes).",
+     "b": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "similarity": 0.8933
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Both sit in Scheduling > Shifts but cover different tasks: A explains how to add a split shift (two shifts on one day), while B explains how to create recurring weekly shifts. The flagged 60-minute and 12-week figures describe different features, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1024",
+   "b": "KB-1141",
+   "similarity": 0.8931,
+   "levels": {},
+   "lexical": 0.0267,
+   "facts": [
+    {
+     "a": "Admins, and Managers with the \"Edit approved timesheets\" permission, can edit an approved timesheet for up to 14 days after the end of the pay period.",
+     "b": "Check that every person in the pay period is approved — the Timesheets page shows a counter like \"38 of 41 approved\".",
+     "similarity": 0.8931
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains how to edit a timesheet after approval within a 14-day window, while Article B explains how to export approved hours to CSV or Excel for payroll. Both are in the timesheet area but answer different tasks, and the flagged \"14 days\" and \"38 of 41 approved\" sentences are about different topics, not a…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1021",
+   "b": "KB-1140",
+   "similarity": 0.8931,
+   "levels": {},
+   "lexical": 0.0069,
+   "facts": [
+    {
+     "a": "We can reissue invoices from the last 12 months.",
+     "b": "You can request a full refund within 30 days of the charge.",
+     "similarity": 0.8931
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both sit in Billing & Plans and reference the Settings → Billing → Invoices page, but A explains downloading invoices and reissuing past ones, while B covers refund eligibility and requests. The \"12 months\" (invoice reissue) and \"30 days\" (refund window) figures govern different actions, so they do not contradict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1068",
+   "similarity": 0.8928,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "similarity": 0.8928
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers syncing shifts to Google Calendar, where the 15-minute figure is how fast events update after a change. Article B covers iPhone notification setup, where 15 minutes to 24 hours is the reminder lead time, so the matching numbers do not address the same fact and there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1152",
+   "b": "KB-1182",
+   "similarity": 0.8928,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Up to 10 locations",
+     "b": "Requires iOS 16 or later.",
+     "similarity": 0.8928
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A compares the Free, Pro and Business plans, while Article B explains how to download and sign in to the mobile apps; both are about Rostermint but answer different questions. The flagged \"Up to 10 locations\" and \"iOS 16 or later\" figures describe different things, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1152",
+   "similarity": 0.8923,
+   "levels": {},
+   "lexical": 0.0088,
+   "facts": [
+    {
+     "a": "Base URL: https://api.rostermint.example/v1",
+     "b": "Up to 10 active members",
+     "similarity": 0.8923
+    },
+    {
+     "a": "curl https://api.rostermint.example/v1/locations \\",
+     "b": "Up to 10 locations",
+     "similarity": 0.8908
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains how to set up and use the REST API (tokens, endpoints, rate limits), while Article B compares the Free, Pro and Business plans. The flagged numeric pairs (base URL vs. member limit, endpoint path vs. location limit) are unrelated, and A's note that the API is on Pro and Business is consistent with B.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1097",
+   "similarity": 0.8923,
+   "levels": {},
+   "lexical": 0.006,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "The default is overtime after 40 hours per week, paid at 1.5× the regular rate.",
+     "similarity": 0.8923
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.8,
+    "reason": "Article A covers leave types and accrual policies under Time Off, while article B covers overtime thresholds and multipliers under Time Clock. The flagged \"1 hour of leave for every 30 hours worked\" is a leave accrual rate, not an overtime rule, so the numbers do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1005",
+   "b": "KB-1052",
+   "similarity": 0.8923,
+   "levels": {},
+   "lexical": 0.0031,
+   "facts": [
+    {
+     "a": "For example, with 15-minute intervals, rounding clock-ins up and clock-outs down, someone who clocks in at 8:53 is paid from 9:00.",
+     "b": "A common setup is a paid 15-minute rest break and an unpaid 30-minute meal break.",
+     "similarity": 0.8923
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers rounding clock-in and clock-out times, while article B covers break rules (paid/unpaid, clocked vs. scheduled, required breaks). Both sit in the same Time Clock & Timesheets folder but answer different tasks; the matching \"15-minute\" figures refer to different settings, so they do not contradict eac…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1111",
+   "b": "KB-1124",
+   "similarity": 0.8922,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Wait 15 minutes and try again, carefully.",
+     "b": "The bank asked for 3-D Secure confirmation and it wasn't completed.",
+     "similarity": 0.8922
+    },
+    {
+     "a": "The lock lifts automatically after 15 minutes.",
+     "b": "We retry three times over 7 days.",
+     "similarity": 0.8912
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers account lockout after failed sign-ins (15-minute lock), while Article B covers failed payments and billing retries (7-day retry window). The flagged \"15 minutes\" and \"three times over 7 days\" figures describe different mechanisms, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1118",
+   "b": "KB-1121",
+   "similarity": 0.8921,
+   "levels": {},
+   "lexical": 0.0052,
+   "facts": [
+    {
+     "a": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "b": "Back in the app, go to ⋮ → Settings → Shift reminders and pick a time from 15 minutes to 24 hours before your shift.",
+     "similarity": 0.8921
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both are in the Rostermint app, but A covers posting and claiming open shifts, while B covers Android setup for personal shift reminders. The \"24 hours\" in A is a fixed reminder for open shifts, not a conflicting reminder-time option like B's 15 minutes to 24 hours setting.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1177",
+   "similarity": 0.8919,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Employees can choose their own reminder time in the mobile app, from 15 minutes to 24 hours before the shift, or switch reminders off.",
+     "b": "Changes usually reach Google Calendar within 15 minutes.",
+     "similarity": 0.8919
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both cover shifts, but A explains push/email shift reminders while B troubleshoots Google Calendar sync. The flagged \"15 minutes\" figures refer to different things (reminder setting range vs. typical sync delay), so they do not contradict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1052",
+   "similarity": 0.8916,
+   "levels": {},
+   "lexical": 0.0085,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "A common setup is a paid 15-minute rest break and an unpaid 30-minute meal break.",
+     "similarity": 0.8916
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers leave types and accrual policies under Settings → Time Off, while Article B covers break rules under Settings → Time Clock. The matching numbers (\"1 hour of leave for every 30 hours worked\" vs. a 30-minute meal break) are unrelated examples, not a shared fact, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1121",
+   "b": "KB-1177",
+   "similarity": 0.8916,
+   "levels": {},
+   "lexical": 0.0027,
+   "facts": [
+    {
+     "a": "Back in the app, go to ⋮ → Settings → Shift reminders and pick a time from 15 minutes to 24 hours before your shift.",
+     "b": "Changes usually reach Google Calendar within 15 minutes.",
+     "similarity": 0.8916
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers Android shift reminder setup (notification channels, alarm permission, battery settings, lead time). Article B covers troubleshooting Google Calendar sync, so they answer different questions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1014",
+   "b": "KB-1030",
+   "similarity": 0.8915,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Rostermint recognizes it as a split shift when the gap between the two is longer than the break you've set as a maximum unpaid break (by default 60 minutes).",
+     "b": "Overnight shifts that cross a daylight saving change show their real length — for example, a 22:00–06:00 shift lasts 9 hours on the night clocks go back.",
+     "similarity": 0.8915
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers split shifts and the maximum unpaid break threshold, while Article B covers time zones per location and daylight saving handling. The flagged sentences describe different facts (a break threshold vs. how overnight shift length is shown across a DST change), so there is no shared question or contradi…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1075",
+   "similarity": 0.8913,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Once connected, every shift your manager publishes for you over the next 8 weeks is added, including the location and any notes.",
+     "b": "Times: ISO 8601, in UTC, with the location's time zone included on each shift",
+     "similarity": 0.8913
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains how an employee connects Google Calendar to see shifts, while Article B covers getting started with the REST API for developers. Both are in Integrations & API, but they answer different questions, and the flagged \"8 weeks\" and \"UTC time zone\" sentences describe different facts, so there is no con…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1138",
+   "similarity": 0.8911,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "Pay periods lock automatically 7 days after they end.",
+     "similarity": 0.8911
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A covers setting up leave types and accrual policies, while Article B covers reviewing and approving timesheets, so they answer different questions. The \"1 hour per 30 hours worked\" and \"7 days after they end\" sentences describe unrelated facts, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1065",
+   "b": "KB-1128",
+   "similarity": 0.8906,
+   "levels": {},
+   "lexical": 0.0056,
+   "facts": [
+    {
+     "a": "Managers can get a notification if someone hasn't clocked in 10 minutes after their shift started.",
+     "b": "When you do, only the affected employees get a notification describing what changed — for example \"Your shift on Friday now starts at 10:00\".",
+     "similarity": 0.8906
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains automatic shift reminders and their settings, while B covers adding, editing and deleting shifts, so they answer different questions. The flagged \"10 minutes\" and \"10:00\" sentences are unrelated notifications (late-clock-in alert for managers vs. change notice for employees), not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1074",
+   "similarity": 0.8906,
+   "levels": {},
+   "lexical": 0.005,
+   "facts": [
+    {
+     "a": "We retain your data for 90 days after closure in case you want to come back.",
+     "b": "Rostermint then gives you 10 backup codes.",
+     "similarity": 0.8906
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers closing a company workspace and its 90-day data retention; article B covers setting up two-factor authentication and its backup codes. Both concern Rostermint account management, but they answer different questions, and the flagged \"90 days\" vs \"10 backup codes\" sentences are unrelated facts, not a…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1012",
+   "b": "KB-1111",
+   "similarity": 0.8899,
+   "levels": {},
+   "lexical": 0.0028,
+   "facts": [
+    {
+     "a": "The link stays valid for 24 hours, and you can only use it once.",
+     "b": "Wait 15 minutes and try again, carefully.",
+     "similarity": 0.8899
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both cover sign-in troubleshooting, but A covers the password-reset link validity (24 hours) and B covers the automatic account lock (15 minutes after 10 failed attempts). The flagged \"24 hours\" and \"15 minutes\" sentences describe different things, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1107",
+   "b": "KB-1169",
+   "similarity": 0.8898,
+   "levels": {},
+   "lexical": 0.0053,
+   "facts": [
+    {
+     "a": "429 Too Many Requests — you've hit the rate limit.",
+     "b": "Use limit to set the page size: default 50, maximum 200.",
+     "similarity": 0.8898
+    },
+    {
+     "a": "400 Bad Request — the request is malformed, for example invalid JSON or a date in the wrong format.",
+     "b": "If you exceed the limit, the API returns 429 Too Many Requests with a Retry-After header in seconds.",
+     "similarity": 0.8877
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both sit in the API folder, but A explains HTTP error codes while B covers rate limit headers and cursor pagination. Both mention 429 with Retry-After, and they agree on it (wait the stated number of seconds), so this is not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1075",
+   "similarity": 0.8898,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "b": "Times: ISO 8601, in UTC, with the location's time zone included on each shift",
+     "similarity": 0.8898
+    },
+    {
+     "a": "How often: every week, every 2 weeks, or every 4 weeks",
+     "b": "From there, try GET /v1/shifts?location_id=...&from=2024-03-04&to=2024-03-10 to fetch a week of shifts.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A explains how to create recurring shifts in the scheduling UI, while B is a getting-started guide for the REST API. The flagged number pairs (12 weeks, 2/4-week intervals, UTC timestamps, a one-week example query) are different facts in different contexts, not contradictions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1051",
+   "b": "KB-1128",
+   "similarity": 0.8897,
+   "levels": {},
+   "lexical": 0.0262,
+   "facts": [
+    {
+     "a": "If the same shifts come up again and again — Morning 7:00–15:00, Close 16:00–23:30 — save them as templates so you can add them with one click.",
+     "b": "When you do, only the affected employees get a notification describing what changed — for example \"Your shift on Friday now starts at 10:00\".",
+     "similarity": 0.8897
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers creating and using shift templates, while Article B covers adding, editing and deleting individual shifts, so they answer different tasks. The matching numbers are only illustrative examples (sample shift times in A, a sample notification in B), not contradicting facts.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1005",
+   "b": "KB-1103",
+   "similarity": 0.8896,
+   "levels": {},
+   "lexical": 0.0063,
+   "facts": [
+    {
+     "a": "For example, with 15-minute intervals, rounding clock-ins up and clock-outs down, someone who clocks in at 8:53 is paid from 9:00.",
+     "b": "By default this happens 4 hours after the scheduled end, and the clock-out time is set to the scheduled end time.",
+     "similarity": 0.8896
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both sit in Time Clock & Timesheets but cover different tasks: A explains rounding clock-in and clock-out times, while B explains automatic clock-out after a forgotten clock-out. The flagged sentences use numbers for different features (rounding example vs. auto clock-out delay), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1133",
+   "similarity": 0.8893,
+   "levels": {},
+   "lexical": 0.0068,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "Create a new SAML 2.0 application for Rostermint.",
+     "similarity": 0.8893
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers installing the Windows desktop app, while Article B covers SAML single sign-on setup for admins. They share no task or question, and the flagged sentences (\"Windows 10 (64-bit)\" vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1044",
+   "b": "KB-1103",
+   "similarity": 0.8892,
+   "levels": {},
+   "lexical": 0.0059,
+   "facts": [
+    {
+     "a": "You set what counts as \"late\" (by default, more than 5 minutes after the shift start) under Settings → Time Clock → Attendance.",
+     "b": "By default this happens 4 hours after the scheduled end, and the clock-out time is set to the scheduled end time.",
+     "similarity": 0.8892
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Both articles are in the Time Clock & Timesheets area, but A covers reports and the 5-minute default for marking someone \"late,\" while B covers automatic clock-out after 4 hours. The two numbers govern different settings, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1070",
+   "b": "KB-1085",
+   "similarity": 0.8892,
+   "levels": {},
+   "lexical": 0.0033,
+   "facts": [
+    {
+     "a": "People who are already signed in are asked within 24 hours.",
+     "b": "The confirmation link is valid for 48 hours.",
+     "similarity": 0.8892
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers requiring two-factor authentication for members, while Article B covers changing the sign-in email address. The \"24 hours\" and \"48 hours\" figures describe unrelated things (when members are asked to set up 2FA versus how long a confirmation link lasts), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1098",
+   "b": "KB-1107",
+   "similarity": 0.8892,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "If you can't get a 2FA code, here's how to get back into your account.",
+     "b": "401 Unauthorized — the token is missing, expired or revoked.",
+     "similarity": 0.8892
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers recovering account access after losing a 2FA authenticator, while Article B lists API HTTP error codes. The only similar sentences are coincidental wording about failed access and error codes, not the same question or fact.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1026",
+   "similarity": 0.8891,
+   "levels": {},
+   "lexical": 0.0238,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "By default on December 31.",
+     "similarity": 0.8891
+    },
+    {
+     "a": "25 days, granted on January 1 or on the employee's start date",
+     "b": "You can change it to the employee's start-date anniversary, or a fixed date such as March 31, in the same policy settings.",
+     "similarity": 0.8855
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A covers creating leave types and accrual policies, while Article B covers what happens to unused leave at year end. The flagged number pairs are different settings (accrual rate and grant date vs. leave-year end date), so both can be true and both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1005",
+   "b": "KB-1097",
+   "similarity": 0.8891,
+   "levels": {},
+   "lexical": 0.0102,
+   "facts": [
+    {
+     "a": "For example, with 15-minute intervals, rounding clock-ins up and clock-outs down, someone who clocks in at 8:53 is paid from 9:00.",
+     "b": "Turn on Daily overtime and set, for example, 1.5× after 8 hours and 2× after 12 hours in one day.",
+     "similarity": 0.8891
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Both sit in Time Clock & Timesheets, but A covers rounding clock-in/out times while B covers overtime rules. The flagged sentences are illustrative examples (15-minute rounding vs. daily overtime multipliers) about different settings, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1107",
+   "similarity": 0.8891,
+   "levels": {},
+   "lexical": 0.0055,
+   "facts": [
+    {
+     "a": "If you go over, the API answers with 429 Too Many Requests; wait and retry.",
+     "b": "400 Bad Request — the request is malformed, for example invalid JSON or a date in the wrong format.",
+     "similarity": 0.8891
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A is a getting-started guide for the REST API (base URL, auth, first request, rate limit), while article B is a reference for HTTP error codes. The flagged 429 and 400 sentences describe different status codes, and both articles agree on the 429 behavior (wait and retry), so nothing contradicts.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1097",
+   "similarity": 0.8891,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "How often: every week, every 2 weeks, or every 4 weeks",
+     "b": "The default is overtime after 40 hours per week, paid at 1.5× the regular rate.",
+     "similarity": 0.8891
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A explains how to create recurring shifts, while Article B explains overtime thresholds and multipliers, so they answer different questions. The flagged sentences describe unrelated facts (repeat frequency vs. overtime threshold), so the number difference is not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1030",
+   "b": "KB-1118",
+   "similarity": 0.8885,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "For example, if your head office is in Chicago and your store is in Denver, a manager in Chicago who opens the Denver schedule sees a 9:00 shift as 9:00 — Denver time.",
+     "b": "If the shift is still open 24 hours before it starts, Rostermint sends one reminder.",
+     "similarity": 0.8885
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A explains how time zones work for locations, shifts and reminders, while Article B covers posting and claiming open shifts. The similar sentences only share a shift-and-time structure; the 9:00 example and the 24-hour reminder concern different facts, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1026",
+   "b": "KB-1103",
+   "similarity": 0.8884,
+   "levels": {},
+   "lexical": 0.0029,
+   "facts": [
+    {
+     "a": "Carry over up to a limit — for example, up to 5 days; anything above is lost.",
+     "b": "By default this happens 4 hours after the scheduled end, and the clock-out time is set to the scheduled end time.",
+     "similarity": 0.8884
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers leave carryover at the end of the leave year, while Article B covers automatic clock-out for forgotten time entries. The similar sentences share sentence structure but describe unrelated features, so the numbers do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1124",
+   "b": "KB-1140",
+   "similarity": 0.8883,
+   "levels": {},
+   "lexical": 0.0047,
+   "facts": [
+    {
+     "a": "We retry three times over 7 days.",
+     "b": "After 30 days, annual payments are non-refundable.",
+     "similarity": 0.8883
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers why a payment fails and how to fix it, while Article B covers refund eligibility and how to request a refund. The flagged \"3 retries over 7 days\" and \"30 days\" sentences describe different things (payment retries vs. refund window), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1044",
+   "b": "KB-1065",
+   "similarity": 0.8883,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "You set what counts as \"late\" (by default, more than 5 minutes after the shift start) under Settings → Time Clock → Attendance.",
+     "b": "Managers can get a notification if someone hasn't clocked in 10 minutes after their shift started.",
+     "similarity": 0.8883
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A defines the default \"late\" threshold (5 minutes) for attendance reports, while Article B covers a manager alert for missing clock-ins (10 minutes) under a different setting. These are separate features with different purposes, so both can stay, though the editor may want to cross-reference them.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1144",
+   "b": "KB-1164",
+   "similarity": 0.8883,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "The link is valid for 60 minutes and can only be used once.",
+     "b": "You can pause up to twice in any 12-month period.",
+     "similarity": 0.8883
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A explains resetting a password via an emailed link, and article B explains pausing a billing subscription. The only overlap is the numeric sentence pair, which states unrelated facts (link validity versus pause limit), so it is not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1098",
+   "b": "KB-1111",
+   "similarity": 0.8881,
+   "levels": {},
+   "lexical": 0.0085,
+   "facts": [
+    {
+     "a": "If you can't get a 2FA code, here's how to get back into your account.",
+     "b": "Wait 15 minutes and try again, carefully.",
+     "similarity": 0.8881
+    },
+    {
+     "a": "You'll then be able to sign in with just your password and set up 2FA again.",
+     "b": "To protect you from people guessing your password, Rostermint temporarily locks an account after 10 failed sign-in attempts in a row.",
+     "similarity": 0.8852
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers recovering access after losing a 2FA device (backup codes, admin 2FA reset, Owner support), while Article B covers temporary lockout after 10 failed sign-ins that lifts after 15 minutes. The shared Account & Security area and the \"10\" and \"you'll be able to sign in\" phrasing don't describe the same…",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1108",
+   "b": "KB-1143",
+   "similarity": 0.8881,
+   "levels": {},
+   "lexical": 0.0071,
+   "facts": [
+    {
+     "a": "Every Free workspace can start one 14-day trial of the Pro plan.",
+     "b": "The download link is valid for 7 days.",
+     "similarity": 0.8881
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A explains how to start a 14-day Pro trial, while Article B explains how to export all workspace data. The matched sentences (\"14-day trial\" and \"7 days\" download link) describe unrelated facts, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1037",
+   "b": "KB-1111",
+   "similarity": 0.8879,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "After 90 days, the data is permanently erased and can no longer be recovered.",
+     "b": "To protect you from people guessing your password, Rostermint temporarily locks an account after 10 failed sign-in attempts in a row.",
+     "similarity": 0.8879
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A explains how an Owner permanently closes a company workspace and the 90-day data retention window. Article B covers temporary sign-in lockout after 10 failed attempts; the matching \"90 days\" and \"10 attempts\" sentences describe unrelated facts, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1132",
+   "similarity": 0.8878,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Times: ISO 8601, in UTC, with the location's time zone included on each shift",
+     "b": "Your published shifts for the next 8 weeks, with location, position and shift notes",
+     "similarity": 0.8878
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Both sit in the Integrations & API area, but A explains the REST API basics (tokens, base URL, rate limits) while B walks through syncing shifts to Google Calendar. The \"UTC\" and \"8 weeks\" details are different facts about different features, not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1122",
+   "b": "KB-1143",
+   "similarity": 0.8876,
+   "levels": {},
+   "lexical": 0.0152,
+   "facts": [
+    {
+     "a": "After 30 days, all data is permanently erased from our systems, including backups, and can't be recovered.",
+     "b": "The download link is valid for 7 days.",
+     "similarity": 0.8876
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains deleting a workspace and the 30-day recovery window, while Article B explains exporting workspace data and the 7-day download link validity. The numbers concern different things (data retention versus link expiry), so both articles should stay.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1164",
+   "similarity": 0.8876,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "How often: every week, every 2 weeks, or every 4 weeks",
+     "b": "Choose how long: 1, 2 or 3 months.",
+     "similarity": 0.8876
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers creating recurring shifts in scheduling, and Article B covers pausing a subscription in billing. The flagged \"every 2 weeks\" and \"1, 2 or 3 months\" lines are unrelated list options, not a contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1152",
+   "similarity": 0.8875,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "Up to 10 locations",
+     "similarity": 0.8875
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.8,
+    "reason": "Article A explains how to install and use the Windows desktop app, while article B compares the Free, Pro and Business plan tiers and their limits. The flagged \"Up to 10 locations\" and \"Windows 10 (64-bit)\" lines describe different things, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1012",
+   "b": "KB-1098",
+   "similarity": 0.8874,
+   "levels": {},
+   "lexical": 0.0048,
+   "facts": [
+    {
+     "a": "Pick a password of at least 10 characters, and you're back in.",
+     "b": "If you can't get a 2FA code, here's how to get back into your account.",
+     "similarity": 0.8874
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A covers resetting a forgotten password via email, while Article B covers recovering access when the 2FA authenticator is lost, using backup codes or an admin reset. The high embedding score comes from generic \"get back into your account\" wording, and the \"10 characters\" line is not contradicted by B.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1044",
+   "b": "KB-1068",
+   "similarity": 0.8874,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "You set what counts as \"late\" (by default, more than 5 minutes after the shift start) under Settings → Time Clock → Attendance.",
+     "b": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "similarity": 0.8874
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.7,
+    "reason": "Both cover shift/time tracking, but A explains timesheet reports and the lateness threshold, while B explains iPhone notification setup for shift reminders. The 5-minute late threshold and the 15-minute to 24-hour reminder lead time are different settings, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1103",
+   "b": "KB-1111",
+   "similarity": 0.8874,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "b": "To protect you from people guessing your password, Rostermint temporarily locks an account after 10 failed sign-in attempts in a row.",
+     "similarity": 0.8874
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.92,
+    "reason": "Article A covers automatic clock-out of employees who forget to clock out, while Article B covers account lockout after failed sign-in attempts. They share only the Rostermint brand and similar sentence structure, not the same question or fact.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1014",
+   "b": "KB-1103",
+   "similarity": 0.8871,
+   "levels": {},
+   "lexical": 0.012,
+   "facts": [
+    {
+     "a": "Rostermint recognizes it as a split shift when the gap between the two is longer than the break you've set as a maximum unpaid break (by default 60 minutes).",
+     "b": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how to create and track split shifts (two shifts on the same day with a long gap), while Article B covers automatic clock-out when an employee forgets to clock out. The flagged 60-minute gap and 20-hour figure are different facts in different contexts, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1026",
+   "b": "KB-1140",
+   "similarity": 0.8871,
+   "levels": {},
+   "lexical": 0.0093,
+   "facts": [
+    {
+     "a": "By default on December 31.",
+     "b": "After 30 days, annual payments are non-refundable.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.97,
+    "reason": "Article A covers leave carryover at the end of the leave year, while Article B covers subscription refunds and billing. The flagged \"December 31\" and \"30 days\" sentences are coincidental number matches, not statements about the same fact.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1030",
+   "b": "KB-1075",
+   "similarity": 0.8871,
+   "levels": {},
+   "lexical": 0.0087,
+   "facts": [
+    {
+     "a": "For example, if your head office is in Chicago and your store is in Denver, a manager in Chicago who opens the Denver schedule sees a 9:00 shift as 9:00 — Denver time.",
+     "b": "Times: ISO 8601, in UTC, with the location's time zone included on each shift",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.9,
+    "reason": "Article A explains how time zones display in the scheduling UI, while Article B covers API setup, authentication and limits. The flagged \"9:00 shift\" and \"UTC with the location's time zone\" sentences describe different layers (display vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1003",
+   "b": "KB-1074",
+   "similarity": 0.8871,
+   "levels": {},
+   "lexical": 0.006,
+   "facts": [
+    {
+     "a": "Requirements: Windows 10 (64-bit).",
+     "b": "Rostermint then gives you 10 backup codes.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.85,
+    "reason": "Article A covers installing the Windows desktop app, while Article B covers setting up two-factor authentication; they answer different questions. The \"10\" overlap is coincidental: A's \"Windows 10 (64-bit)\" is a system requirement and B's \"10 backup codes\" is unrelated.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1068",
+   "similarity": 0.8871,
+   "levels": {},
+   "lexical": 0.0033,
+   "facts": [
+    {
+     "a": "How often: every week, every 2 weeks, or every 4 weeks",
+     "b": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "similarity": 0.8871
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Article A explains how to create recurring shifts (repeat days, frequency, end date), while Article B explains how to turn on shift reminders in iOS and Rostermint. The numeric options in the flagged sentences (repeat frequency vs. reminder lead time) describe different settings, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1013",
+   "b": "KB-1068",
+   "similarity": 0.8868,
+   "levels": {},
+   "lexical": 0.0082,
+   "facts": [
+    {
+     "a": "The Rostermint app requires iOS 14 or later.",
+     "b": "Pick how long before your shift you want to be reminded, from 15 minutes to 24 hours.",
+     "similarity": 0.8868
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.95,
+    "reason": "Both articles cover the Rostermint iPhone app, but A troubleshoots crashes and loading problems while B explains how to set up shift reminders. The iOS 14 requirement and the 15-minute to 24-hour reminder range are different facts about different tasks, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1044",
+   "similarity": 0.8867,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "You set what counts as \"late\" (by default, more than 5 minutes after the shift start) under Settings → Time Clock → Attendance.",
+     "similarity": 0.8867
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers syncing shifts to Google Calendar, while B covers time clock reports and attendance settings. The flagged \"15 minutes\" and \"5 minutes\" figures describe unrelated features, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1138",
+   "b": "KB-1140",
+   "similarity": 0.8866,
+   "levels": {},
+   "lexical": 0.0022,
+   "facts": [
+    {
+     "a": "Pay periods lock automatically 7 days after they end.",
+     "b": "After 30 days, annual payments are non-refundable.",
+     "similarity": 0.8866
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.95,
+    "reason": "Article A covers reviewing and approving employee timesheets and the payroll lock period, while Article B covers subscription refund rules. The flagged pair (7-day pay period lock vs.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1065",
+   "similarity": 0.8863,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "Employees can choose their own reminder time in the mobile app, from 15 minutes to 24 hours before the shift, or switch reminders off.",
+     "similarity": 0.8863
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A covers connecting Google Calendar sync for shifts, while Article B covers shift reminder notifications and their settings; they answer different questions. The \"15 minutes\" figures refer to different things (calendar update latency vs. selectable reminder time), so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1107",
+   "b": "KB-1135",
+   "similarity": 0.886,
+   "levels": {},
+   "lexical": 0.0055,
+   "facts": [
+    {
+     "a": "401 Unauthorized — the token is missing, expired or revoked.",
+     "b": "Choose an expiry: 30 days, 90 days, 1 year or never.",
+     "similarity": 0.886
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.93,
+    "reason": "Article A explains HTTP error codes returned by the API, while article B explains how to create a personal API token and its expiry options. The flagged \"expiry\" sentences describe different things (401 error cause vs. token lifetime choices), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1023",
+   "b": "KB-1074",
+   "similarity": 0.8858,
+   "levels": {},
+   "lexical": 0.0028,
+   "facts": [
+    {
+     "a": "They're stored for 12 months and then deleted automatically.",
+     "b": "Devices you've already used are remembered for 30 days.",
+     "similarity": 0.8858
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.9,
+    "reason": "Article A covers photo verification at clock-in and how long photos are stored, while Article B covers two-factor authentication and how long trusted devices are remembered. The \"12 months\" and \"30 days\" figures describe different features, so they don't contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1029",
+   "b": "KB-1166",
+   "similarity": 0.8857,
+   "levels": {},
+   "lexical": 0.0061,
+   "facts": [
+    {
+     "a": "If your manager changes or cancels a shift, the event updates within about 15 minutes.",
+     "b": "Urgent notifications, like a shift being cancelled within the next 12 hours, still come through.",
+     "similarity": 0.8857
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.85,
+    "reason": "Article A covers syncing shifts to Google Calendar, where changes appear within about 15 minutes. Article B covers notification preferences, where the 12-hour window applies to urgent cancellation alerts, so the two numbers describe different features and do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1023",
+   "b": "KB-1111",
+   "similarity": 0.8857,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "They're stored for 12 months and then deleted automatically.",
+     "b": "The lock lifts automatically after 15 minutes.",
+     "similarity": 0.8857
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.97,
+    "reason": "Article A covers clock-in photo verification and how long photos are stored, while Article B covers why an account gets locked after failed sign-ins. The matching sentences about \"automatically\" and different numbers (12 months vs 15 minutes) describe unrelated facts, so there is no contradiction.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1018",
+   "b": "KB-1020",
+   "similarity": 0.8856,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "1 hour of leave for every 30 hours worked",
+     "b": "How often: every week, every 2 weeks, or every 4 weeks",
+     "similarity": 0.8856
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.92,
+    "reason": "Article A covers setting up leave types and accrual policies under Time Off, while Article B covers creating recurring shifts under Scheduling. The matching sentences are coincidental number phrasing about different features, so there is no shared fact to contradict.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1123",
+   "b": "KB-1124",
+   "similarity": 0.8853,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "After 14 days, annual payments are non-refundable, but you can cancel so the plan doesn't renew.",
+     "b": "We retry three times over 7 days.",
+     "similarity": 0.8853
+    }
+   ],
+   "verdict": {
+    "kind": "related",
+    "confidence": 0.92,
+    "reason": "Article A covers when refunds are available for annual and monthly plans, while Article B covers why a payment failed and how retries work. The flagged \"14 days\" and \"7 days\" sentences refer to different processes, so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1020",
+   "b": "KB-1030",
+   "similarity": 0.8851,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "Rostermint creates the shifts for the next 12 weeks and keeps adding new ones as time moves on.",
+     "b": "Overnight shifts that cross a daylight saving change show their real length — for example, a 22:00–06:00 shift lasts 9 hours on the night clocks go back.",
+     "similarity": 0.8851
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.93,
+    "reason": "Article A covers creating recurring shifts, while Article B covers how time zones and daylight saving affect shift display and reminders. The flagged sentences are about different facts (a 12-week generation window vs. overnight shift length across a DST change), so they do not contradict each other.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "a": "KB-1075",
+   "b": "KB-1103",
+   "similarity": 0.8851,
+   "levels": {},
+   "lexical": 0,
+   "facts": [
+    {
+     "a": "From there, try GET /v1/shifts?location_id=...&from=2024-03-04&to=2024-03-10 to fetch a week of shifts.",
+     "b": "Rostermint has a safety net so a forgotten clock-out doesn't turn into a 20-hour shift on the timesheet.",
+     "similarity": 0.8851
+    }
+   ],
+   "verdict": {
+    "kind": "distinct",
+    "confidence": 0.9,
+    "reason": "Article A explains how to get started with the REST API (base URL, tokens, rate limits), while Article B covers the automatic clock-out feature for forgotten time entries. The flagged sentences are unrelated (an example API date range versus a 20-hour shift), so there is no shared question or contradicting fact.",
+    "model": "claude-haiku-5-5"
+   }
+  }
+ ]
+}

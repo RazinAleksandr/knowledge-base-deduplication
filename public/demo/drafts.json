@@ -1,0 +1,500 @@
+{
+ "model": "Xenova/multilingual-e5-small",
+ "results": [
+  {
+   "id": "DRAFT-01",
+   "matches": [
+    {
+     "id": "KB-1012",
+     "similarity": 0.9665,
+     "levels": {
+      "title": 0.9293,
+      "body": 0.9665,
+      "chunk": 0.9374
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1144",
+     "similarity": 0.9589,
+     "levels": {
+      "title": 0.8918,
+      "body": 0.9589,
+      "chunk": 0.9449
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1112",
+     "similarity": 0.9497,
+     "levels": {
+      "title": 0.8339,
+      "body": 0.9302,
+      "chunk": 0.9497
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1111",
+     "similarity": 0.9437,
+     "levels": {
+      "title": 0.8646,
+      "body": 0.9437,
+      "chunk": 0.8994
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1085",
+     "similarity": 0.9331,
+     "levels": {
+      "title": 0.8595,
+      "body": 0.9331,
+      "chunk": 0.9181
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-02",
+   "matches": [
+    {
+     "id": "KB-1141",
+     "similarity": 0.9628,
+     "levels": {
+      "title": 0.8785,
+      "body": 0.9628,
+      "chunk": 0.9628
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1142",
+     "similarity": 0.9546,
+     "levels": {
+      "title": 0.8987,
+      "body": 0.9546,
+      "chunk": 0.9472
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1050",
+     "similarity": 0.9308,
+     "levels": {
+      "title": 0.8862,
+      "body": 0.9308,
+      "chunk": 0.9173
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1138",
+     "similarity": 0.9213,
+     "levels": {
+      "title": 0.8877,
+      "body": 0.9213,
+      "chunk": 0.9056
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1062",
+     "similarity": 0.9181,
+     "levels": {
+      "title": 0.8882,
+      "body": 0.9162,
+      "chunk": 0.9181
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-03",
+   "matches": [
+    {
+     "id": "KB-1074",
+     "similarity": 0.957,
+     "levels": {
+      "title": 0.8794,
+      "body": 0.957,
+      "chunk": 0.9506
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1113",
+     "similarity": 0.9511,
+     "levels": {
+      "title": 0.9082,
+      "body": 0.9511,
+      "chunk": 0.9428
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1098",
+     "similarity": 0.9306,
+     "levels": {
+      "title": 0.8837,
+      "body": 0.9306,
+      "chunk": 0.9134
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1144",
+     "similarity": 0.9136,
+     "levels": {
+      "title": 0.8514,
+      "body": 0.9136,
+      "chunk": 0.8939
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1031",
+     "similarity": 0.9073,
+     "levels": {
+      "title": 0.8561,
+      "body": 0.9073,
+      "chunk": 0.8928
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-04",
+   "matches": [
+    {
+     "id": "KB-1105",
+     "similarity": 0.9699,
+     "levels": {
+      "title": 0.9084,
+      "body": 0.9699,
+      "chunk": 0.9539
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1160",
+     "similarity": 0.932,
+     "levels": {
+      "title": 0.8132,
+      "body": 0.932,
+      "chunk": 0.908
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1147",
+     "similarity": 0.9282,
+     "levels": {
+      "title": 0.8327,
+      "body": 0.9282,
+      "chunk": 0.9094
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1020",
+     "similarity": 0.9261,
+     "levels": {
+      "title": 0.8371,
+      "body": 0.9196,
+      "chunk": 0.9261
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1128",
+     "similarity": 0.9247,
+     "levels": {
+      "title": 0.8118,
+      "body": 0.9247,
+      "chunk": 0.9073
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-05",
+   "matches": [
+    {
+     "id": "KB-1164",
+     "similarity": 0.9632,
+     "levels": {
+      "title": 0.8301,
+      "body": 0.9632,
+      "chunk": 0.9472
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1056",
+     "similarity": 0.9266,
+     "levels": {
+      "title": 0.8382,
+      "body": 0.9266,
+      "chunk": 0.9181
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1077",
+     "similarity": 0.9167,
+     "levels": {
+      "title": 0.8125,
+      "body": 0.9167,
+      "chunk": 0.9163
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1029",
+     "similarity": 0.9084,
+     "levels": {
+      "title": 0.7921,
+      "body": 0.9084,
+      "chunk": 0.8757
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1079",
+     "similarity": 0.9081,
+     "levels": {
+      "title": 0.8126,
+      "body": 0.9081,
+      "chunk": 0.897
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-06",
+   "matches": [
+    {
+     "id": "KB-1014",
+     "similarity": 0.9145,
+     "levels": {
+      "title": 0.8428,
+      "body": 0.9145,
+      "chunk": 0.8892
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1095",
+     "similarity": 0.9109,
+     "levels": {
+      "title": 0.8346,
+      "body": 0.9109,
+      "chunk": 0.8863
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1050",
+     "similarity": 0.9098,
+     "levels": {
+      "title": 0.8406,
+      "body": 0.9098,
+      "chunk": 0.886
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1059",
+     "similarity": 0.9073,
+     "levels": {
+      "title": 0.8069,
+      "body": 0.9073,
+      "chunk": 0.9036
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1142",
+     "similarity": 0.9064,
+     "levels": {
+      "title": 0.8257,
+      "body": 0.9064,
+      "chunk": 0.8855
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-07",
+   "matches": [
+    {
+     "id": "KB-1078",
+     "similarity": 0.9392,
+     "levels": {
+      "title": 0.892,
+      "body": 0.9392,
+      "chunk": 0.9208
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1022",
+     "similarity": 0.9361,
+     "levels": {
+      "title": 0.845,
+      "body": 0.9361,
+      "chunk": 0.919
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1079",
+     "similarity": 0.9271,
+     "levels": {
+      "title": 0.794,
+      "body": 0.9271,
+      "chunk": 0.9045
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1105",
+     "similarity": 0.9268,
+     "levels": {
+      "title": 0.8605,
+      "body": 0.9011,
+      "chunk": 0.9268
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1128",
+     "similarity": 0.9267,
+     "levels": {
+      "title": 0.8662,
+      "body": 0.9267,
+      "chunk": 0.9138
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-08",
+   "matches": [
+    {
+     "id": "KB-1118",
+     "similarity": 0.9124,
+     "levels": {
+      "title": 0.8875,
+      "body": 0.9124,
+      "chunk": 0.9108
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1125",
+     "similarity": 0.9074,
+     "levels": {
+      "title": 0.8754,
+      "body": 0.9074,
+      "chunk": 0.8831
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1086",
+     "similarity": 0.9065,
+     "levels": {
+      "title": 0.845,
+      "body": 0.9065,
+      "chunk": 0.8781
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1060",
+     "similarity": 0.902,
+     "levels": {
+      "title": 0.8626,
+      "body": 0.902,
+      "chunk": 0.8807
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1009",
+     "similarity": 0.9006,
+     "levels": {
+      "title": 0.8258,
+      "body": 0.8921,
+      "chunk": 0.9006
+     },
+     "match": false
+    }
+   ]
+  },
+  {
+   "id": "DRAFT-09",
+   "matches": [
+    {
+     "id": "KB-1120",
+     "similarity": 0.957,
+     "levels": {
+      "title": 0.957,
+      "body": 0.932,
+      "chunk": 0.9312
+     },
+     "match": true
+    },
+    {
+     "id": "KB-1182",
+     "similarity": 0.8938,
+     "levels": {
+      "title": 0.8475,
+      "body": 0.8938,
+      "chunk": 0.8748
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1085",
+     "similarity": 0.8933,
+     "levels": {
+      "title": 0.8449,
+      "body": 0.8644,
+      "chunk": 0.8933
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1003",
+     "similarity": 0.8882,
+     "levels": {
+      "title": 0.8351,
+      "body": 0.8882,
+      "chunk": 0.8867
+     },
+     "match": false
+    },
+    {
+     "id": "KB-1076",
+     "similarity": 0.8867,
+     "levels": {
+      "title": 0.8345,
+      "body": 0.8823,
+      "chunk": 0.8867
+     },
+     "match": false
+    }
+   ]
+  }
+ ]
+}
